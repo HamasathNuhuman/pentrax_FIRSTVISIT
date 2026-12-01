@@ -1,0 +1,2501 @@
+service_category,time_of_day_hour,day_of_week,people_waiting,active_counters,avg_service_duration_mins,actual_wait_mins
+Identity & Civil Registration,14,1,3,7,11.58,2.92
+Transport & Licensing,8,0,10,1,14.81,167.46
+Transport & Licensing,14,3,10,6,16.6,30.2
+Travel & Immigration,8,4,27,4,18.62,140.79
+Travel & Immigration,8,4,0,6,19.39,0.0
+Administrative & Certification,9,5,6,4,10.97,23.83
+Identity & Civil Registration,12,2,23,2,13.23,185.26
+Transport & Licensing,13,4,18,6,16.5,69.42
+Civil Registration,11,4,47,5,15.5,224.99
+Identity & Civil Registration,9,1,16,4,13.62,67.53
+Travel & Immigration,9,5,9,3,22.59,88.19
+Administrative & Certification,15,0,10,3,11.23,35.12
+Transport & Licensing,16,3,24,4,12.77,73.99
+Transport & Licensing,14,5,21,2,13.58,154.58
+Transport & Licensing,8,3,0,2,14.17,0.0
+Transport & Licensing,15,5,23,2,14.12,172.31
+Travel & Immigration,14,0,3,1,19.8,67.16
+Identity & Civil Registration,12,3,29,7,15.35,81.59
+Administrative & Certification,9,4,21,2,12.76,199.87
+Travel & Immigration,16,3,17,2,20.68,172.69
+Travel & Immigration,11,5,38,2,19.02,502.89
+Civil Registration,8,2,23,7,7.42,28.09
+Identity & Civil Registration,9,4,24,4,14.16,129.67
+Administrative & Certification,11,2,18,3,10.06,75.38
+Transport & Licensing,8,5,7,3,16.4,39.57
+Transport & Licensing,10,0,12,1,20.63,362.49
+Travel & Immigration,12,1,19,3,22.73,174.26
+Administrative & Certification,16,0,19,2,11.73,130.56
+Travel & Immigration,8,4,13,6,17.88,42.78
+Travel & Immigration,13,1,7,1,18.87,154.22
+Travel & Immigration,16,1,4,3,19.79,30.1
+Civil Registration,15,5,0,6,10.29,0.0
+Identity & Civil Registration,16,2,4,6,15.1,9.81
+Travel & Immigration,9,0,22,4,20.79,167.78
+Administrative & Certification,15,0,15,2,7.61,66.65
+Identity & Civil Registration,16,1,19,3,16.63,106.55
+Administrative & Certification,10,5,19,2,10.23,134.71
+Administrative & Certification,12,3,23,5,6.2,33.9
+Civil Registration,12,5,27,3,11.89,141.65
+Transport & Licensing,12,1,11,5,16.62,45.38
+Identity & Civil Registration,10,2,26,5,16.14,112.31
+Transport & Licensing,16,0,12,7,15.26,31.79
+Transport & Licensing,16,2,12,3,17.82,71.34
+Civil Registration,11,3,42,7,12.41,103.68
+Identity & Civil Registration,15,4,3,3,11.11,8.97
+Administrative & Certification,11,2,24,5,6.89,40.16
+Travel & Immigration,15,4,8,5,22.47,45.96
+Administrative & Certification,13,3,26,6,12.63,69.15
+Transport & Licensing,12,1,15,4,16.71,78.49
+Transport & Licensing,9,5,32,6,19.29,145.5
+Transport & Licensing,13,2,4,3,18.32,30.05
+Identity & Civil Registration,10,0,8,4,15.5,40.89
+Civil Registration,9,5,17,4,10.0,56.92
+Travel & Immigration,9,5,32,5,23.81,210.87
+Travel & Immigration,16,0,27,5,21.18,136.21
+Identity & Civil Registration,8,5,5,1,13.15,71.93
+Travel & Immigration,15,5,21,6,18.53,67.54
+Identity & Civil Registration,15,4,7,6,14.56,21.13
+Transport & Licensing,8,1,3,1,12.32,34.82
+Transport & Licensing,13,3,19,7,17.54,59.07
+Administrative & Certification,13,3,24,5,7.9,51.98
+Transport & Licensing,11,3,8,1,16.82,169.47
+Civil Registration,14,3,16,4,10.85,44.41
+Administrative & Certification,11,3,15,6,9.42,40.03
+Travel & Immigration,11,3,36,2,18.33,421.77
+Civil Registration,11,4,21,7,11.65,53.44
+Administrative & Certification,15,3,17,3,14.16,75.37
+Civil Registration,13,0,28,2,15.05,295.1
+Identity & Civil Registration,11,0,32,3,14.78,235.86
+Travel & Immigration,16,5,12,4,19.94,65.85
+Transport & Licensing,15,5,16,5,17.86,64.18
+Identity & Civil Registration,16,3,13,7,16.49,31.16
+Travel & Immigration,14,1,16,2,18.17,144.43
+Identity & Civil Registration,11,4,33,7,13.83,100.37
+Transport & Licensing,14,0,12,4,11.99,40.08
+Travel & Immigration,10,2,33,1,22.47,943.13
+Civil Registration,10,1,13,7,16.54,42.66
+Civil Registration,12,0,21,3,12.18,121.28
+Travel & Immigration,16,4,25,5,15.32,89.87
+Transport & Licensing,13,3,12,5,17.34,50.79
+Administrative & Certification,11,1,21,1,8.01,214.7
+Travel & Immigration,12,3,8,2,18.54,91.85
+Identity & Civil Registration,10,0,20,5,15.38,96.09
+Administrative & Certification,13,2,5,3,10.56,23.23
+Transport & Licensing,11,3,33,1,14.93,633.82
+Transport & Licensing,12,2,11,1,14.57,195.74
+Identity & Civil Registration,11,4,10,6,14.28,36.29
+Civil Registration,10,1,29,2,11.1,206.1
+Transport & Licensing,16,0,22,1,13.56,342.77
+Administrative & Certification,11,3,41,4,9.27,118.96
+Travel & Immigration,8,5,10,1,20.75,218.4
+Administrative & Certification,11,2,34,5,9.61,85.46
+Administrative & Certification,12,0,15,4,6.89,36.47
+Civil Registration,8,5,19,5,14.18,57.46
+Administrative & Certification,10,2,38,4,5.0,58.19
+Civil Registration,9,1,12,6,11.02,32.93
+Civil Registration,12,3,21,5,10.64,59.07
+Transport & Licensing,14,1,19,3,16.33,101.6
+Transport & Licensing,16,5,22,1,17.24,400.0
+Identity & Civil Registration,11,1,12,2,16.48,127.08
+Administrative & Certification,15,3,12,1,8.43,98.69
+Identity & Civil Registration,9,3,21,1,15.29,404.11
+Administrative & Certification,15,1,16,2,10.43,85.06
+Identity & Civil Registration,13,2,19,2,10.23,122.56
+Transport & Licensing,14,0,16,1,20.18,368.3
+Transport & Licensing,14,3,5,3,12.83,23.53
+Transport & Licensing,12,4,7,4,16.92,42.71
+Transport & Licensing,10,5,47,2,16.86,541.31
+Travel & Immigration,12,1,15,2,20.61,180.75
+Transport & Licensing,15,1,0,1,14.91,0.0
+Civil Registration,16,3,22,1,13.82,300.59
+Transport & Licensing,16,4,23,2,12.57,162.48
+Travel & Immigration,9,5,9,4,19.86,62.41
+Travel & Immigration,13,0,10,5,18.76,55.84
+Travel & Immigration,8,1,4,6,18.51,11.02
+Travel & Immigration,14,1,17,5,20.94,71.29
+Identity & Civil Registration,16,1,22,5,16.37,78.71
+Identity & Civil Registration,8,2,20,7,13.24,43.08
+Civil Registration,13,5,22,2,13.72,196.4
+Identity & Civil Registration,16,0,14,6,14.11,38.48
+Travel & Immigration,15,4,23,7,18.04,69.42
+Transport & Licensing,11,3,13,4,15.43,65.89
+Transport & Licensing,8,3,17,6,15.34,42.51
+Travel & Immigration,16,4,4,1,18.47,84.74
+Administrative & Certification,16,0,4,7,10.94,5.28
+Travel & Immigration,13,4,26,4,20.52,185.87
+Identity & Civil Registration,16,1,6,2,10.5,33.36
+Transport & Licensing,8,3,12,1,12.37,144.2
+Travel & Immigration,13,4,14,6,20.93,72.26
+Transport & Licensing,8,3,4,4,14.21,13.42
+Travel & Immigration,16,1,10,3,20.66,68.22
+Travel & Immigration,14,2,3,3,21.72,26.28
+Identity & Civil Registration,16,2,4,7,11.2,4.11
+Travel & Immigration,13,0,5,3,16.89,42.22
+Transport & Licensing,8,4,20,1,19.68,446.31
+Civil Registration,8,0,22,2,12.77,164.36
+Transport & Licensing,11,2,40,2,15.08,382.33
+Identity & Civil Registration,14,3,16,5,11.95,39.22
+Civil Registration,9,0,30,6,10.88,83.02
+Travel & Immigration,15,5,17,6,17.38,53.86
+Administrative & Certification,10,2,28,5,11.94,84.46
+Civil Registration,12,0,6,6,10.29,14.5
+Civil Registration,9,3,34,3,14.41,213.7
+Travel & Immigration,12,3,20,5,19.12,97.1
+Administrative & Certification,12,3,21,1,7.7,196.36
+Administrative & Certification,8,4,11,4,9.06,30.3
+Identity & Civil Registration,13,2,24,4,8.23,53.66
+Civil Registration,15,4,3,1,11.73,42.45
+Administrative & Certification,16,2,15,4,9.63,32.68
+Identity & Civil Registration,10,3,13,6,15.81,45.81
+Administrative & Certification,15,0,15,3,5.85,34.71
+Civil Registration,15,3,14,4,14.56,51.96
+Administrative & Certification,16,1,9,3,11.81,29.56
+Civil Registration,11,4,44,2,14.75,478.67
+Travel & Immigration,15,4,19,1,19.88,434.31
+Transport & Licensing,13,5,26,3,18.23,207.65
+Identity & Civil Registration,8,5,10,6,10.76,19.73
+Travel & Immigration,10,0,49,7,21.57,234.14
+Travel & Immigration,14,0,17,5,18.3,72.38
+Transport & Licensing,9,5,11,5,12.37,45.49
+Administrative & Certification,11,2,21,5,7.53,42.62
+Transport & Licensing,14,0,3,4,16.01,13.2
+Travel & Immigration,9,1,15,3,18.19,113.33
+Travel & Immigration,12,5,30,5,20.83,165.38
+Travel & Immigration,9,2,20,6,16.02,69.93
+Administrative & Certification,12,0,16,3,5.32,35.76
+Civil Registration,10,4,31,4,15.02,176.64
+Identity & Civil Registration,16,1,14,4,15.99,53.88
+Civil Registration,8,2,14,2,9.69,64.51
+Identity & Civil Registration,16,0,28,3,13.99,147.69
+Identity & Civil Registration,15,3,16,1,16.24,254.9
+Identity & Civil Registration,15,2,0,4,14.92,0.0
+Transport & Licensing,15,5,13,5,16.33,47.21
+Transport & Licensing,9,2,40,5,18.41,193.6
+Transport & Licensing,16,1,16,7,14.39,31.61
+Travel & Immigration,13,0,28,1,20.07,781.14
+Transport & Licensing,16,1,7,6,15.96,16.09
+Identity & Civil Registration,15,2,15,6,13.4,38.31
+Administrative & Certification,13,0,15,4,9.14,48.68
+Travel & Immigration,11,2,13,2,20.16,164.29
+Administrative & Certification,9,5,31,3,10.08,144.0
+Identity & Civil Registration,8,4,21,5,11.69,56.49
+Travel & Immigration,11,3,28,7,21.76,117.8
+Transport & Licensing,15,5,9,5,13.85,30.44
+Travel & Immigration,12,4,24,4,19.52,167.95
+Travel & Immigration,12,3,19,5,19.35,89.79
+Identity & Civil Registration,10,5,18,1,14.79,365.78
+Civil Registration,13,0,4,5,7.34,10.94
+Civil Registration,13,4,12,1,13.96,234.38
+Civil Registration,16,1,16,7,10.51,26.82
+Transport & Licensing,14,4,16,7,18.68,57.2
+Transport & Licensing,13,5,23,4,14.95,111.54
+Transport & Licensing,16,2,13,3,15.89,68.13
+Civil Registration,11,0,35,6,16.21,147.93
+Administrative & Certification,16,2,15,5,9.39,25.68
+Identity & Civil Registration,11,2,38,5,16.73,162.83
+Civil Registration,9,5,29,4,12.09,119.67
+Identity & Civil Registration,11,5,43,2,14.91,443.1
+Civil Registration,9,3,21,1,12.15,325.33
+Administrative & Certification,9,5,40,2,11.87,327.99
+Civil Registration,15,2,6,4,10.49,17.05
+Administrative & Certification,15,2,21,3,7.84,56.79
+Travel & Immigration,9,5,40,4,18.6,258.74
+Transport & Licensing,15,4,31,2,16.22,284.45
+Travel & Immigration,8,3,13,7,19.51,33.73
+Civil Registration,10,2,37,3,13.56,216.55
+Transport & Licensing,14,4,21,6,18.87,77.12
+Administrative & Certification,10,4,12,3,7.85,51.38
+Civil Registration,14,2,3,4,10.39,9.93
+Transport & Licensing,15,0,4,5,12.84,17.66
+Civil Registration,8,0,15,2,16.47,143.97
+Transport & Licensing,8,0,1,2,16.67,7.41
+Transport & Licensing,16,2,8,3,17.06,40.93
+Travel & Immigration,12,3,23,6,17.05,74.79
+Transport & Licensing,12,4,11,2,16.0,122.34
+Civil Registration,12,1,16,4,13.12,60.52
+Identity & Civil Registration,11,4,21,5,13.44,85.83
+Identity & Civil Registration,14,3,17,5,16.37,62.44
+Travel & Immigration,13,0,34,4,25.09,296.67
+Administrative & Certification,9,2,7,1,7.92,69.66
+Identity & Civil Registration,13,1,12,1,11.75,167.31
+Travel & Immigration,14,5,12,4,18.07,62.84
+Transport & Licensing,9,5,37,6,19.53,174.79
+Civil Registration,11,4,44,1,14.29,932.99
+Transport & Licensing,15,3,21,7,15.7,50.15
+Civil Registration,13,2,17,5,12.08,52.76
+Administrative & Certification,9,1,37,1,8.2,389.9
+Travel & Immigration,8,4,9,3,21.96,74.87
+Travel & Immigration,13,0,16,2,19.16,214.13
+Identity & Civil Registration,12,1,11,7,13.43,30.34
+Travel & Immigration,16,0,26,4,21.34,159.36
+Administrative & Certification,12,2,19,3,9.59,72.47
+Identity & Civil Registration,16,1,21,2,13.48,140.77
+Transport & Licensing,9,1,13,4,16.02,66.29
+Travel & Immigration,12,2,5,1,21.75,136.22
+Transport & Licensing,9,5,28,2,19.62,382.9
+Transport & Licensing,13,3,10,2,17.29,105.76
+Travel & Immigration,9,4,20,5,21.77,135.75
+Civil Registration,12,5,29,5,11.56,88.71
+Transport & Licensing,11,5,24,4,14.44,124.87
+Identity & Civil Registration,9,2,18,1,15.44,352.43
+Travel & Immigration,8,5,13,3,20.38,95.48
+Identity & Civil Registration,12,5,10,6,10.87,24.5
+Transport & Licensing,16,5,1,2,15.28,9.1
+Transport & Licensing,9,2,17,2,15.82,171.62
+Identity & Civil Registration,11,1,21,1,12.88,343.83
+Transport & Licensing,10,3,24,6,19.26,109.36
+Travel & Immigration,15,5,7,1,21.06,154.55
+Transport & Licensing,11,5,21,5,19.02,108.6
+Identity & Civil Registration,16,3,17,7,14.58,37.62
+Identity & Civil Registration,10,0,19,5,14.18,84.89
+Travel & Immigration,8,2,12,3,17.94,71.47
+Identity & Civil Registration,13,4,10,2,14.03,95.67
+Civil Registration,13,3,26,1,12.03,371.32
+Transport & Licensing,16,2,12,2,12.99,77.34
+Identity & Civil Registration,15,2,6,7,12.81,9.02
+Transport & Licensing,15,0,6,2,15.29,55.55
+Identity & Civil Registration,13,1,32,1,14.91,571.5
+Identity & Civil Registration,11,4,33,6,15.01,129.17
+Travel & Immigration,11,1,35,3,18.72,277.76
+Transport & Licensing,9,5,46,3,17.03,364.63
+Identity & Civil Registration,11,0,40,6,13.6,140.33
+Civil Registration,11,3,36,4,5.69,68.72
+Administrative & Certification,8,2,18,7,8.93,26.51
+Administrative & Certification,9,4,30,4,12.37,134.5
+Travel & Immigration,12,5,11,5,16.3,52.17
+Travel & Immigration,11,3,41,7,20.25,162.17
+Civil Registration,16,3,16,4,15.49,59.92
+Transport & Licensing,12,4,0,2,14.33,0.0
+Travel & Immigration,16,3,26,7,20.0,80.27
+Civil Registration,13,1,19,2,9.13,105.43
+Identity & Civil Registration,8,2,7,1,17.58,119.89
+Identity & Civil Registration,9,1,10,5,13.82,39.54
+Administrative & Certification,14,2,10,7,10.1,18.9
+Travel & Immigration,12,3,14,1,22.98,389.77
+Travel & Immigration,10,1,36,6,21.46,171.62
+Travel & Immigration,12,1,15,6,18.07,53.37
+Transport & Licensing,16,4,27,7,14.58,71.98
+Identity & Civil Registration,11,2,32,3,15.09,202.8
+Identity & Civil Registration,8,1,19,2,12.63,124.5
+Civil Registration,10,4,37,4,7.34,106.31
+Travel & Immigration,16,4,22,1,19.88,505.28
+Transport & Licensing,14,4,18,6,12.74,48.99
+Travel & Immigration,15,4,22,5,23.56,120.16
+Travel & Immigration,16,5,7,4,20.39,39.77
+Administrative & Certification,9,3,26,4,8.01,66.32
+Identity & Civil Registration,10,1,22,5,12.46,73.79
+Travel & Immigration,8,5,10,4,15.84,38.77
+Travel & Immigration,8,1,18,6,17.58,52.61
+Travel & Immigration,15,1,11,7,22.24,41.11
+Administrative & Certification,16,4,26,7,14.91,63.26
+Civil Registration,9,5,37,5,13.6,141.96
+Administrative & Certification,14,2,22,6,9.8,39.98
+Civil Registration,12,4,1,3,11.05,2.83
+Travel & Immigration,8,5,24,1,17.9,454.43
+Travel & Immigration,16,4,22,3,24.53,207.87
+Administrative & Certification,15,0,17,7,9.58,25.08
+Travel & Immigration,13,3,13,1,24.65,386.79
+Civil Registration,14,1,26,4,15.07,95.79
+Identity & Civil Registration,11,5,7,2,10.17,52.94
+Civil Registration,15,0,25,4,10.53,79.8
+Administrative & Certification,12,5,12,2,8.53,64.73
+Identity & Civil Registration,16,1,7,6,13.82,12.85
+Administrative & Certification,8,2,3,6,9.87,6.83
+Travel & Immigration,9,1,14,6,26.59,83.58
+Identity & Civil Registration,16,4,21,5,11.63,61.62
+Civil Registration,10,2,27,2,12.5,217.32
+Travel & Immigration,10,4,18,4,21.36,139.21
+Civil Registration,15,0,7,1,12.0,94.94
+Identity & Civil Registration,9,2,26,3,14.24,160.25
+Transport & Licensing,12,5,22,4,13.7,96.78
+Transport & Licensing,10,5,44,5,16.23,202.96
+Identity & Civil Registration,9,1,28,1,15.13,535.1
+Civil Registration,16,2,19,6,12.72,40.81
+Civil Registration,9,2,36,4,13.25,150.52
+Transport & Licensing,8,3,23,7,19.11,71.42
+Transport & Licensing,14,3,21,4,18.06,90.93
+Transport & Licensing,15,0,1,4,16.16,3.46
+Administrative & Certification,9,4,23,5,7.42,51.15
+Transport & Licensing,14,1,14,6,14.68,36.49
+Civil Registration,12,1,8,2,11.52,55.02
+Identity & Civil Registration,15,5,18,4,14.56,75.39
+Transport & Licensing,9,4,9,1,14.95,199.89
+Administrative & Certification,16,2,16,4,7.94,31.42
+Administrative & Certification,13,5,14,6,7.39,20.43
+Civil Registration,15,2,25,7,8.37,32.28
+Civil Registration,11,3,16,2,11.48,119.04
+Identity & Civil Registration,16,1,9,3,10.77,35.11
+Identity & Civil Registration,13,1,20,4,11.8,68.18
+Travel & Immigration,9,2,23,3,19.13,188.15
+Travel & Immigration,16,3,10,2,17.06,85.44
+Civil Registration,15,4,3,3,12.84,18.24
+Civil Registration,10,2,15,3,13.63,87.47
+Administrative & Certification,12,5,7,4,8.79,23.68
+Travel & Immigration,11,3,12,7,19.04,45.41
+Administrative & Certification,12,0,16,4,11.18,59.21
+Administrative & Certification,16,4,15,3,8.43,45.4
+Civil Registration,16,3,25,5,10.28,53.75
+Civil Registration,9,2,6,6,14.63,16.73
+Administrative & Certification,16,2,25,4,11.95,76.86
+Transport & Licensing,11,1,27,4,17.32,146.58
+Civil Registration,14,3,17,2,14.04,117.9
+Transport & Licensing,14,3,6,7,11.65,11.09
+Travel & Immigration,12,2,5,7,22.98,20.17
+Administrative & Certification,12,1,10,2,10.86,66.07
+Civil Registration,12,2,15,3,14.22,86.41
+Administrative & Certification,15,2,13,2,10.85,70.69
+Administrative & Certification,11,2,22,7,10.11,43.4
+Identity & Civil Registration,10,1,13,1,13.39,218.73
+Identity & Civil Registration,11,3,26,2,14.81,246.77
+Travel & Immigration,9,1,16,3,19.31,130.4
+Identity & Civil Registration,11,3,45,4,15.91,230.26
+Civil Registration,9,0,32,2,8.51,200.48
+Travel & Immigration,8,2,17,4,18.81,80.1
+Administrative & Certification,14,4,11,6,14.5,31.24
+Administrative & Certification,8,4,24,6,8.62,41.44
+Identity & Civil Registration,13,4,27,1,13.47,503.95
+Administrative & Certification,15,4,14,1,8.06,130.57
+Identity & Civil Registration,14,0,23,1,14.74,394.12
+Transport & Licensing,12,2,7,7,14.38,21.35
+Administrative & Certification,9,3,7,5,9.59,16.62
+Administrative & Certification,16,4,11,4,11.87,38.61
+Civil Registration,15,3,18,6,10.46,31.32
+Administrative & Certification,13,5,18,5,11.73,58.16
+Identity & Civil Registration,8,1,5,2,15.81,41.01
+Travel & Immigration,8,0,20,4,22.32,129.39
+Travel & Immigration,10,0,14,5,20.31,84.53
+Civil Registration,9,3,39,1,19.13,952.27
+Identity & Civil Registration,15,3,3,5,16.32,9.05
+Transport & Licensing,9,1,24,4,16.71,127.73
+Civil Registration,10,4,41,1,10.07,612.98
+Transport & Licensing,16,4,18,2,15.79,158.49
+Travel & Immigration,15,2,3,4,23.14,18.85
+Civil Registration,9,1,38,3,15.76,256.05
+Administrative & Certification,11,4,21,3,13.25,140.31
+Identity & Civil Registration,12,4,29,5,15.73,128.53
+Transport & Licensing,13,1,28,3,13.24,143.05
+Transport & Licensing,16,1,20,4,17.07,86.24
+Civil Registration,15,2,12,6,9.27,13.91
+Civil Registration,16,3,13,1,8.73,110.06
+Identity & Civil Registration,8,0,25,3,14.53,138.41
+Administrative & Certification,10,5,36,1,11.15,550.8
+Administrative & Certification,13,2,23,7,11.99,56.4
+Civil Registration,8,2,29,2,13.09,192.09
+Identity & Civil Registration,11,0,38,6,15.17,151.21
+Identity & Civil Registration,9,5,12,2,11.83,93.67
+Identity & Civil Registration,16,1,26,3,13.77,118.37
+Administrative & Certification,8,5,21,5,6.68,29.39
+Administrative & Certification,9,2,42,6,5.59,49.0
+Identity & Civil Registration,9,5,37,2,15.63,397.08
+Transport & Licensing,9,1,28,2,14.34,256.11
+Identity & Civil Registration,13,0,27,7,15.92,86.8
+Civil Registration,11,4,21,3,14.44,143.92
+Travel & Immigration,16,4,15,2,18.64,165.49
+Transport & Licensing,10,3,24,6,17.3,90.87
+Administrative & Certification,12,0,19,1,8.55,225.02
+Identity & Civil Registration,13,5,10,7,9.94,17.94
+Identity & Civil Registration,13,2,21,7,14.27,55.31
+Civil Registration,15,5,13,6,10.96,24.99
+Civil Registration,9,5,44,3,11.03,228.77
+Administrative & Certification,12,5,8,1,14.35,143.72
+Transport & Licensing,15,4,4,3,12.64,19.36
+Civil Registration,15,4,9,3,12.84,43.82
+Administrative & Certification,13,3,28,7,7.81,38.11
+Travel & Immigration,13,0,32,5,22.0,201.11
+Travel & Immigration,15,2,21,7,20.66,65.7
+Travel & Immigration,13,4,11,6,20.83,52.95
+Identity & Civil Registration,16,4,3,6,11.92,3.79
+Administrative & Certification,9,3,9,1,8.32,93.54
+Identity & Civil Registration,11,4,26,1,16.04,613.19
+Identity & Civil Registration,9,0,25,1,17.9,664.31
+Civil Registration,8,2,15,5,13.06,41.27
+Civil Registration,12,3,12,2,10.03,72.86
+Identity & Civil Registration,10,5,9,7,14.75,30.24
+Identity & Civil Registration,11,1,42,1,19.34,1037.31
+Transport & Licensing,11,1,27,7,16.23,81.84
+Administrative & Certification,13,2,5,5,13.22,18.79
+Identity & Civil Registration,16,1,21,1,12.37,258.46
+Civil Registration,15,3,21,1,11.91,244.84
+Travel & Immigration,11,3,10,3,21.36,94.35
+Administrative & Certification,10,4,19,3,10.87,102.5
+Transport & Licensing,14,5,14,3,14.31,76.19
+Transport & Licensing,9,0,12,4,14.22,64.08
+Travel & Immigration,12,1,14,1,22.17,372.21
+Travel & Immigration,11,1,15,1,22.62,434.21
+Identity & Civil Registration,9,1,14,5,17.33,65.87
+Administrative & Certification,13,4,28,7,13.97,85.83
+Administrative & Certification,10,0,28,2,10.3,214.66
+Identity & Civil Registration,9,0,23,7,13.32,72.28
+Transport & Licensing,13,5,15,3,18.97,119.81
+Identity & Civil Registration,9,5,23,3,15.57,163.76
+Transport & Licensing,14,1,3,1,13.84,42.16
+Administrative & Certification,9,1,19,3,7.73,65.11
+Identity & Civil Registration,11,3,15,4,15.08,69.52
+Travel & Immigration,15,3,10,5,19.61,39.81
+Identity & Civil Registration,10,5,28,2,13.94,268.97
+Travel & Immigration,14,2,5,2,22.36,52.73
+Administrative & Certification,14,0,0,4,11.67,0.04
+Identity & Civil Registration,16,2,13,1,16.93,214.65
+Civil Registration,9,3,33,2,7.75,168.65
+Administrative & Certification,14,3,1,5,10.56,2.68
+Civil Registration,16,3,10,7,13.53,16.44
+Identity & Civil Registration,14,5,19,5,10.64,44.63
+Travel & Immigration,9,4,15,2,18.56,209.28
+Travel & Immigration,15,1,23,7,18.15,61.93
+Transport & Licensing,8,2,12,4,16.05,45.86
+Civil Registration,13,4,22,6,15.58,88.29
+Administrative & Certification,12,2,17,2,14.45,149.78
+Travel & Immigration,12,2,13,5,18.21,60.92
+Civil Registration,12,1,17,1,13.16,272.92
+Administrative & Certification,8,1,5,5,11.23,11.86
+Administrative & Certification,12,4,14,2,10.85,102.07
+Travel & Immigration,16,5,16,7,20.88,52.59
+Identity & Civil Registration,11,4,33,1,14.67,715.69
+Travel & Immigration,10,1,27,5,23.71,165.72
+Travel & Immigration,16,0,1,1,22.43,23.77
+Identity & Civil Registration,8,0,8,5,11.67,16.24
+Transport & Licensing,12,2,23,4,17.75,123.96
+Administrative & Certification,12,3,13,7,11.96,25.59
+Identity & Civil Registration,12,5,28,5,14.69,108.34
+Transport & Licensing,16,5,3,3,18.49,19.49
+Identity & Civil Registration,11,0,25,1,14.41,532.19
+Transport & Licensing,16,4,5,5,16.44,21.14
+Travel & Immigration,8,1,9,4,20.27,45.64
+Identity & Civil Registration,14,1,8,1,9.56,76.13
+Administrative & Certification,13,3,11,5,9.82,30.01
+Identity & Civil Registration,10,0,40,2,12.53,369.87
+Travel & Immigration,10,2,20,2,17.39,224.96
+Identity & Civil Registration,14,3,11,1,17.15,183.92
+Administrative & Certification,13,1,28,3,11.11,125.9
+Transport & Licensing,13,3,26,2,15.93,250.52
+Administrative & Certification,8,2,6,1,8.76,54.27
+Travel & Immigration,13,4,26,4,20.65,187.42
+Travel & Immigration,16,1,18,2,22.18,196.25
+Transport & Licensing,8,0,24,1,14.18,391.17
+Transport & Licensing,12,3,13,4,15.99,63.51
+Administrative & Certification,12,1,23,1,11.91,329.58
+Identity & Civil Registration,16,4,5,7,9.74,5.68
+Transport & Licensing,10,0,8,4,15.87,48.42
+Identity & Civil Registration,12,3,3,7,13.06,4.22
+Civil Registration,14,5,10,7,11.71,13.71
+Administrative & Certification,8,0,17,7,8.9,30.81
+Civil Registration,15,1,0,4,12.3,0.84
+Transport & Licensing,15,5,5,3,20.23,32.5
+Travel & Immigration,14,3,23,6,19.29,77.52
+Civil Registration,13,1,23,1,12.64,351.46
+Civil Registration,14,1,8,6,16.39,19.92
+Travel & Immigration,15,4,18,3,18.79,128.63
+Transport & Licensing,16,5,5,1,19.99,105.95
+Transport & Licensing,11,2,16,2,16.01,164.08
+Administrative & Certification,12,2,10,2,13.92,86.04
+Administrative & Certification,13,4,18,1,11.65,292.02
+Transport & Licensing,9,1,38,5,16.68,170.96
+Transport & Licensing,15,1,16,1,15.86,248.31
+Civil Registration,14,4,17,6,10.63,34.45
+Travel & Immigration,13,1,10,4,20.17,59.87
+Identity & Civil Registration,10,4,9,6,15.97,36.24
+Civil Registration,11,2,10,3,11.97,51.25
+Administrative & Certification,11,5,32,1,9.3,413.98
+Travel & Immigration,13,0,28,2,19.45,382.71
+Identity & Civil Registration,15,5,4,5,16.18,12.39
+Transport & Licensing,14,1,0,6,18.7,0.0
+Administrative & Certification,16,0,11,2,8.53,57.9
+Administrative & Certification,16,4,1,3,8.53,6.18
+Civil Registration,14,3,3,7,12.83,6.28
+Travel & Immigration,11,5,17,6,23.36,94.93
+Travel & Immigration,13,0,8,3,22.52,88.68
+Civil Registration,11,0,31,2,9.25,207.89
+Civil Registration,13,3,10,3,11.42,45.61
+Civil Registration,15,5,12,4,9.95,30.79
+Administrative & Certification,11,2,28,4,9.41,89.26
+Transport & Licensing,12,4,11,2,19.53,146.33
+Administrative & Certification,8,5,16,1,6.87,113.75
+Administrative & Certification,14,5,2,4,6.44,5.22
+Administrative & Certification,12,3,15,6,8.18,26.55
+Identity & Civil Registration,12,4,18,2,14.63,185.66
+Administrative & Certification,12,3,14,3,11.37,63.42
+Identity & Civil Registration,9,4,32,2,14.96,353.89
+Travel & Immigration,13,3,29,2,22.59,394.72
+Travel & Immigration,14,3,26,5,16.12,88.15
+Civil Registration,11,2,34,3,14.61,204.5
+Identity & Civil Registration,9,3,28,2,13.31,234.86
+Identity & Civil Registration,11,4,42,7,15.61,148.47
+Administrative & Certification,9,5,41,2,7.09,201.75
+Civil Registration,11,3,16,2,12.01,119.16
+Civil Registration,13,0,10,7,12.52,25.16
+Administrative & Certification,9,3,37,4,12.54,148.68
+Identity & Civil Registration,14,1,9,1,10.51,91.77
+Administrative & Certification,10,0,38,3,10.07,193.41
+Administrative & Certification,16,0,9,4,7.61,23.13
+Travel & Immigration,14,3,17,2,21.11,173.37
+Identity & Civil Registration,10,5,25,4,15.71,139.66
+Identity & Civil Registration,13,3,21,5,16.83,86.36
+Civil Registration,8,2,12,2,10.82,62.74
+Travel & Immigration,8,0,3,6,22.04,11.34
+Identity & Civil Registration,16,4,28,4,16.99,137.15
+Travel & Immigration,15,0,7,7,16.38,18.02
+Identity & Civil Registration,9,5,25,1,15.35,532.06
+Travel & Immigration,10,4,37,3,22.11,411.39
+Identity & Civil Registration,9,5,23,6,13.43,72.93
+Transport & Licensing,11,1,28,7,13.34,75.97
+Identity & Civil Registration,10,0,44,2,16.07,525.49
+Identity & Civil Registration,10,1,30,7,11.36,66.18
+Identity & Civil Registration,12,4,18,2,13.61,170.75
+Administrative & Certification,9,1,34,3,9.91,146.82
+Identity & Civil Registration,15,5,25,3,15.57,137.22
+Travel & Immigration,14,0,14,3,18.62,99.54
+Travel & Immigration,14,0,1,7,18.49,0.5
+Travel & Immigration,9,1,25,6,20.22,115.52
+Transport & Licensing,14,4,15,6,18.21,53.76
+Administrative & Certification,15,3,11,2,15.03,81.35
+Civil Registration,9,2,35,7,8.68,57.45
+Administrative & Certification,14,3,15,4,10.69,40.03
+Civil Registration,11,3,24,5,9.61,59.64
+Administrative & Certification,15,3,22,5,12.24,54.56
+Travel & Immigration,12,3,20,5,17.94,86.42
+Transport & Licensing,15,0,5,5,14.52,18.1
+Administrative & Certification,9,1,18,4,8.7,49.14
+Transport & Licensing,11,3,16,5,15.83,68.76
+Administrative & Certification,10,0,33,7,10.71,74.93
+Travel & Immigration,10,2,19,3,21.06,172.49
+Identity & Civil Registration,10,0,29,4,13.99,152.2
+Travel & Immigration,11,4,13,2,17.07,165.57
+Identity & Civil Registration,9,0,25,3,15.6,185.6
+Administrative & Certification,14,0,4,6,9.88,12.37
+Civil Registration,12,3,19,5,14.56,64.19
+Civil Registration,15,1,14,2,10.44,76.44
+Civil Registration,14,2,19,4,8.47,41.31
+Transport & Licensing,9,1,34,6,15.93,123.43
+Travel & Immigration,8,1,5,1,22.85,113.36
+Administrative & Certification,11,4,37,1,10.35,569.11
+Travel & Immigration,12,4,5,3,19.56,44.52
+Civil Registration,10,1,20,5,10.09,50.79
+Identity & Civil Registration,15,4,26,3,17.87,178.47
+Identity & Civil Registration,13,4,27,6,11.73,82.23
+Civil Registration,14,3,20,6,10.4,37.29
+Administrative & Certification,8,3,19,4,11.25,52.94
+Travel & Immigration,15,5,15,3,15.92,84.57
+Administrative & Certification,9,2,31,1,12.8,507.24
+Identity & Civil Registration,12,2,5,6,15.37,15.63
+Identity & Civil Registration,11,3,15,7,15.98,46.55
+Administrative & Certification,15,5,15,4,11.23,40.15
+Identity & Civil Registration,10,4,16,4,13.65,80.97
+Identity & Civil Registration,10,0,7,6,11.66,24.85
+Travel & Immigration,11,2,3,5,19.69,15.68
+Administrative & Certification,11,4,20,1,7.85,228.27
+Transport & Licensing,9,1,24,5,17.07,104.05
+Identity & Civil Registration,9,5,21,7,15.77,70.94
+Administrative & Certification,10,4,23,6,13.25,77.45
+Administrative & Certification,12,5,19,4,10.82,68.42
+Administrative & Certification,11,0,29,4,12.03,131.41
+Administrative & Certification,11,3,32,2,9.35,190.28
+Civil Registration,14,3,4,5,10.95,5.58
+Administrative & Certification,10,3,17,2,11.04,118.8
+Civil Registration,16,5,10,3,11.15,40.98
+Administrative & Certification,14,2,8,2,10.59,38.54
+Travel & Immigration,9,3,14,3,17.67,109.49
+Transport & Licensing,10,4,41,3,14.06,284.93
+Transport & Licensing,9,4,50,1,17.4,1290.54
+Transport & Licensing,10,4,16,6,17.95,74.79
+Transport & Licensing,11,2,35,4,13.83,157.05
+Transport & Licensing,9,5,5,7,17.48,16.68
+Transport & Licensing,8,0,19,2,14.83,160.9
+Identity & Civil Registration,11,2,19,5,14.04,74.1
+Administrative & Certification,14,3,25,2,13.12,161.32
+Travel & Immigration,10,0,31,4,21.78,256.09
+Civil Registration,15,2,9,4,13.75,32.64
+Travel & Immigration,11,3,14,4,24.2,110.44
+Administrative & Certification,16,3,26,5,8.45,47.36
+Administrative & Certification,10,0,41,6,7.83,82.98
+Administrative & Certification,12,1,26,3,8.41,84.34
+Travel & Immigration,14,1,19,6,19.44,64.63
+Transport & Licensing,8,3,11,2,10.82,61.6
+Civil Registration,16,1,14,3,11.54,51.95
+Transport & Licensing,11,3,30,3,14.8,185.82
+Transport & Licensing,12,4,18,7,17.72,68.26
+Civil Registration,13,4,17,1,12.78,304.17
+Civil Registration,13,1,29,3,10.68,124.66
+Identity & Civil Registration,8,5,4,3,15.3,23.42
+Identity & Civil Registration,15,0,7,6,15.59,22.34
+Travel & Immigration,13,0,18,4,18.31,115.63
+Travel & Immigration,16,0,18,7,18.92,57.71
+Identity & Civil Registration,12,1,21,6,9.1,36.39
+Travel & Immigration,13,5,13,5,17.6,59.77
+Transport & Licensing,11,1,44,6,14.37,136.15
+Civil Registration,16,4,24,2,12.16,170.81
+Civil Registration,15,2,0,4,9.92,0.0
+Civil Registration,16,0,14,5,10.87,40.07
+Travel & Immigration,12,2,11,2,17.3,108.36
+Civil Registration,15,0,24,1,12.38,337.46
+Transport & Licensing,11,2,13,1,16.94,283.14
+Civil Registration,12,3,8,6,12.89,23.81
+Travel & Immigration,14,3,1,5,20.03,0.5
+Civil Registration,8,1,13,2,8.61,54.84
+Identity & Civil Registration,14,4,11,6,12.64,28.51
+Transport & Licensing,8,3,16,5,15.1,44.45
+Civil Registration,13,1,10,6,11.11,22.2
+Civil Registration,12,2,15,7,12.16,34.11
+Transport & Licensing,12,0,23,7,19.14,88.48
+Administrative & Certification,12,5,7,2,11.79,50.32
+Transport & Licensing,12,4,23,6,13.83,77.14
+Administrative & Certification,11,1,34,3,11.49,161.74
+Administrative & Certification,12,4,10,3,11.41,53.74
+Travel & Immigration,13,4,6,5,18.23,31.62
+Transport & Licensing,14,3,14,5,17.87,48.5
+Civil Registration,12,0,14,3,11.65,73.34
+Travel & Immigration,13,5,21,7,16.9,61.94
+Travel & Immigration,15,5,23,2,21.0,260.98
+Administrative & Certification,16,5,28,1,10.48,307.06
+Administrative & Certification,8,5,11,1,9.5,114.93
+Travel & Immigration,14,5,21,6,19.92,73.88
+Transport & Licensing,10,4,24,3,14.42,168.34
+Civil Registration,9,0,52,4,13.34,260.59
+Administrative & Certification,15,2,21,5,9.9,35.12
+Travel & Immigration,8,1,26,4,20.37,128.61
+Travel & Immigration,15,1,8,5,20.79,35.19
+Transport & Licensing,14,4,24,1,13.46,367.3
+Transport & Licensing,16,4,27,2,14.03,215.19
+Identity & Civil Registration,14,3,17,7,9.14,24.0
+Civil Registration,15,4,28,4,13.24,108.05
+Identity & Civil Registration,9,0,19,2,11.33,161.24
+Transport & Licensing,16,1,7,3,16.29,38.62
+Identity & Civil Registration,9,5,41,3,14.82,287.63
+Civil Registration,10,2,28,2,13.33,241.91
+Travel & Immigration,9,3,45,3,17.35,330.66
+Transport & Licensing,11,2,24,6,15.86,81.41
+Travel & Immigration,14,1,16,1,23.67,375.33
+Administrative & Certification,10,4,32,3,13.77,216.82
+Administrative & Certification,15,4,6,4,12.17,23.31
+Identity & Civil Registration,13,4,39,4,14.74,203.7
+Administrative & Certification,13,2,17,7,7.79,23.36
+Transport & Licensing,16,3,14,7,17.58,37.81
+Transport & Licensing,11,5,33,3,15.65,244.19
+Identity & Civil Registration,11,3,34,4,15.23,166.53
+Transport & Licensing,16,2,25,1,14.61,362.76
+Transport & Licensing,13,1,27,5,15.62,107.03
+Travel & Immigration,13,3,12,2,20.36,149.54
+Identity & Civil Registration,10,2,14,1,14.54,254.75
+Travel & Immigration,9,3,25,5,21.09,130.03
+Administrative & Certification,9,0,29,2,8.73,190.98
+Transport & Licensing,10,1,9,4,13.04,34.69
+Identity & Civil Registration,9,4,30,1,17.57,777.81
+Administrative & Certification,14,2,17,6,15.48,44.0
+Administrative & Certification,8,2,16,6,10.98,35.33
+Identity & Civil Registration,13,3,22,5,11.09,58.85
+Administrative & Certification,16,2,20,6,8.3,23.91
+Travel & Immigration,14,4,1,4,21.12,6.53
+Travel & Immigration,11,1,19,2,22.95,273.3
+Travel & Immigration,8,4,12,2,17.33,118.03
+Transport & Licensing,15,1,25,2,15.73,192.83
+Administrative & Certification,8,2,8,2,10.43,42.4
+Transport & Licensing,14,3,5,3,17.9,29.84
+Administrative & Certification,14,5,22,2,9.24,110.0
+Administrative & Certification,9,1,15,5,6.56,26.43
+Identity & Civil Registration,14,3,13,2,15.37,100.76
+Civil Registration,9,0,15,5,14.47,64.64
+Transport & Licensing,10,0,44,3,15.82,341.74
+Travel & Immigration,15,4,0,5,20.89,0.0
+Identity & Civil Registration,16,4,4,4,12.96,9.33
+Identity & Civil Registration,10,2,26,7,12.14,62.46
+Travel & Immigration,16,3,3,4,22.26,14.89
+Transport & Licensing,16,2,14,3,16.85,79.4
+Identity & Civil Registration,14,1,9,5,15.08,25.02
+Identity & Civil Registration,9,2,13,5,17.3,60.32
+Identity & Civil Registration,10,1,40,4,11.68,150.22
+Travel & Immigration,14,4,19,4,18.79,99.75
+Identity & Civil Registration,16,2,19,4,14.35,70.48
+Travel & Immigration,15,1,12,3,18.76,75.16
+Travel & Immigration,11,3,29,3,21.72,267.86
+Travel & Immigration,10,4,30,7,19.59,131.07
+Transport & Licensing,16,1,14,5,13.82,38.59
+Travel & Immigration,10,5,24,1,20.14,666.43
+Transport & Licensing,11,2,40,7,16.37,126.87
+Transport & Licensing,16,3,23,5,18.06,82.04
+Administrative & Certification,13,5,6,1,10.86,87.62
+Transport & Licensing,10,2,44,6,17.01,165.24
+Travel & Immigration,8,1,6,5,20.7,22.44
+Travel & Immigration,11,4,21,7,19.59,94.57
+Civil Registration,16,0,11,4,10.42,32.61
+Travel & Immigration,11,2,40,4,20.64,264.17
+Identity & Civil Registration,14,5,8,3,13.27,37.57
+Administrative & Certification,10,2,20,3,13.72,116.1
+Administrative & Certification,14,4,0,5,12.95,0.0
+Identity & Civil Registration,14,3,9,6,15.39,27.97
+Transport & Licensing,13,1,2,7,16.83,7.63
+Identity & Civil Registration,14,1,17,6,13.81,39.44
+Transport & Licensing,13,3,17,5,13.23,49.99
+Identity & Civil Registration,11,0,23,4,13.52,116.03
+Travel & Immigration,14,2,9,3,20.22,55.95
+Transport & Licensing,15,2,22,6,16.5,68.18
+Transport & Licensing,15,5,13,3,17.03,75.75
+Travel & Immigration,9,0,47,2,22.03,764.55
+Administrative & Certification,14,5,23,7,8.48,30.39
+Transport & Licensing,8,2,12,5,14.5,32.45
+Civil Registration,13,3,4,3,15.19,23.14
+Transport & Licensing,13,3,9,7,17.7,26.87
+Transport & Licensing,11,1,20,7,15.14,54.34
+Civil Registration,16,5,25,3,11.76,101.01
+Transport & Licensing,15,1,16,4,15.77,61.25
+Administrative & Certification,8,0,12,4,10.07,34.67
+Administrative & Certification,9,4,17,5,11.04,56.11
+Transport & Licensing,9,3,23,7,21.58,91.63
+Transport & Licensing,16,5,7,4,16.42,29.49
+Civil Registration,12,2,12,6,13.46,33.9
+Transport & Licensing,14,0,1,5,12.29,4.16
+Civil Registration,15,0,8,7,10.93,17.31
+Travel & Immigration,14,2,12,3,22.7,90.06
+Civil Registration,8,1,14,3,12.89,61.2
+Civil Registration,9,5,39,3,5.0,91.55
+Identity & Civil Registration,11,0,30,7,15.48,102.93
+Administrative & Certification,11,5,19,5,14.22,85.0
+Identity & Civil Registration,14,1,9,2,9.61,41.14
+Identity & Civil Registration,9,0,47,1,17.34,1202.59
+Administrative & Certification,11,1,22,4,5.0,35.8
+Travel & Immigration,10,0,35,6,22.06,195.38
+Travel & Immigration,9,2,12,4,19.98,76.95
+Transport & Licensing,9,1,25,4,10.83,94.2
+Civil Registration,9,3,13,6,12.98,31.52
+Identity & Civil Registration,13,3,4,4,16.53,19.82
+Transport & Licensing,11,0,33,7,16.8,123.08
+Identity & Civil Registration,11,0,15,5,15.29,68.34
+Travel & Immigration,12,0,33,6,19.09,151.75
+Administrative & Certification,14,1,6,6,5.9,5.63
+Administrative & Certification,15,0,12,5,11.52,28.48
+Civil Registration,12,1,17,1,15.85,327.51
+Transport & Licensing,13,3,27,3,18.49,200.94
+Transport & Licensing,14,1,8,1,11.63,91.41
+Travel & Immigration,14,1,4,4,16.67,17.03
+Identity & Civil Registration,9,2,18,2,12.14,136.68
+Civil Registration,16,3,18,4,8.5,38.27
+Transport & Licensing,9,1,5,3,16.1,35.89
+Administrative & Certification,11,1,35,1,10.87,482.57
+Identity & Civil Registration,13,2,12,1,10.85,154.82
+Transport & Licensing,11,0,21,4,17.71,137.96
+Administrative & Certification,10,2,34,1,11.32,487.42
+Administrative & Certification,16,5,14,6,8.79,20.57
+Travel & Immigration,8,2,12,6,19.62,42.12
+Identity & Civil Registration,10,0,41,5,9.71,120.36
+Civil Registration,16,4,11,2,11.27,64.12
+Administrative & Certification,14,0,16,6,10.02,26.54
+Administrative & Certification,8,1,5,5,10.37,16.5
+Transport & Licensing,14,0,25,3,16.83,162.91
+Identity & Civil Registration,16,5,7,1,14.54,108.33
+Identity & Civil Registration,8,5,12,4,13.42,40.85
+Travel & Immigration,11,3,21,6,20.63,97.95
+Travel & Immigration,12,3,11,1,22.2,293.39
+Identity & Civil Registration,9,3,8,1,13.79,141.38
+Transport & Licensing,9,3,8,3,16.7,57.39
+Travel & Immigration,9,3,11,4,19.59,67.73
+Identity & Civil Registration,9,5,27,4,12.58,116.06
+Identity & Civil Registration,11,4,26,3,15.15,193.46
+Travel & Immigration,12,0,27,2,18.78,355.41
+Transport & Licensing,10,2,18,1,16.85,383.58
+Administrative & Certification,10,5,9,1,10.06,123.7
+Travel & Immigration,9,2,17,1,19.33,417.28
+Civil Registration,15,1,16,5,11.28,34.91
+Administrative & Certification,9,5,23,6,8.88,43.23
+Travel & Immigration,16,3,0,4,16.38,2.13
+Civil Registration,12,3,14,1,12.84,219.56
+Travel & Immigration,15,2,22,3,20.51,148.23
+Identity & Civil Registration,13,0,30,7,15.87,102.6
+Civil Registration,10,2,35,2,10.83,241.05
+Travel & Immigration,13,2,17,4,24.17,124.81
+Administrative & Certification,10,5,34,4,9.16,110.28
+Transport & Licensing,9,1,26,3,14.07,159.21
+Transport & Licensing,10,0,32,4,13.81,165.88
+Travel & Immigration,10,2,37,4,16.19,193.09
+Identity & Civil Registration,9,5,14,4,17.37,91.65
+Civil Registration,8,2,9,6,15.02,20.54
+Administrative & Certification,16,2,10,5,11.32,30.0
+Identity & Civil Registration,12,4,11,1,12.03,184.32
+Administrative & Certification,11,3,6,1,13.98,109.29
+Transport & Licensing,16,1,4,3,15.23,16.29
+Civil Registration,10,5,9,7,11.41,20.61
+Transport & Licensing,11,3,18,1,19.16,435.07
+Administrative & Certification,15,0,17,1,11.45,222.97
+Identity & Civil Registration,13,2,22,5,18.84,107.57
+Identity & Civil Registration,11,5,34,4,14.55,171.47
+Transport & Licensing,10,2,20,2,15.13,194.71
+Administrative & Certification,8,3,0,2,8.65,0.0
+Identity & Civil Registration,8,3,23,5,9.94,43.42
+Transport & Licensing,9,4,50,4,15.39,285.48
+Identity & Civil Registration,15,5,0,5,16.52,0.0
+Transport & Licensing,13,0,16,2,17.32,190.67
+Transport & Licensing,11,3,15,4,16.04,79.21
+Identity & Civil Registration,15,3,3,7,11.81,2.73
+Transport & Licensing,9,0,33,3,16.5,270.47
+Administrative & Certification,9,4,24,3,12.23,141.35
+Administrative & Certification,11,0,25,2,10.95,206.61
+Identity & Civil Registration,16,2,5,5,14.37,12.01
+Civil Registration,13,1,15,1,10.25,182.3
+Civil Registration,15,0,11,2,13.91,86.51
+Travel & Immigration,10,4,34,5,13.11,139.44
+Identity & Civil Registration,15,1,6,1,14.84,86.24
+Administrative & Certification,8,1,12,7,15.65,32.32
+Transport & Licensing,10,5,30,3,12.68,176.83
+Administrative & Certification,12,5,32,3,9.47,128.36
+Identity & Civil Registration,8,0,8,4,13.98,31.57
+Identity & Civil Registration,15,1,1,5,12.98,0.5
+Administrative & Certification,15,4,15,4,12.28,50.01
+Civil Registration,12,4,18,7,13.04,47.37
+Transport & Licensing,10,5,22,7,16.34,70.9
+Administrative & Certification,8,3,17,2,11.75,100.73
+Identity & Civil Registration,13,0,6,5,14.04,22.21
+Identity & Civil Registration,12,5,13,3,21.0,117.17
+Identity & Civil Registration,14,0,6,7,14.33,12.05
+Identity & Civil Registration,13,0,22,2,14.43,218.58
+Identity & Civil Registration,9,4,43,3,10.24,219.44
+Administrative & Certification,9,3,30,5,8.8,64.83
+Transport & Licensing,15,0,16,6,18.52,57.72
+Administrative & Certification,9,1,13,1,7.06,114.21
+Administrative & Certification,16,3,12,4,5.25,13.77
+Administrative & Certification,8,1,26,3,10.07,86.72
+Civil Registration,14,4,25,5,15.02,86.88
+Civil Registration,16,2,17,4,12.09,54.21
+Administrative & Certification,11,3,19,7,9.26,31.07
+Civil Registration,8,2,15,7,7.91,16.63
+Identity & Civil Registration,15,2,6,5,14.99,19.84
+Transport & Licensing,9,2,17,5,17.45,76.19
+Administrative & Certification,12,4,17,7,6.08,21.01
+Administrative & Certification,16,3,4,2,12.5,23.93
+Administrative & Certification,14,3,22,6,11.68,43.83
+Identity & Civil Registration,8,3,8,6,16.49,18.6
+Transport & Licensing,15,1,24,1,17.28,403.36
+Administrative & Certification,9,5,25,7,11.44,58.98
+Transport & Licensing,14,3,16,5,17.15,54.95
+Administrative & Certification,13,4,26,3,11.91,145.86
+Administrative & Certification,10,5,7,4,6.0,12.87
+Travel & Immigration,11,5,42,4,16.7,242.65
+Identity & Civil Registration,9,4,22,7,12.38,63.75
+Travel & Immigration,16,4,14,7,19.71,46.04
+Civil Registration,10,2,35,6,12.85,103.01
+Identity & Civil Registration,10,4,23,5,14.71,101.24
+Identity & Civil Registration,12,1,9,1,16.46,175.91
+Transport & Licensing,14,4,20,7,18.53,56.31
+Travel & Immigration,12,0,19,1,18.08,478.09
+Travel & Immigration,12,5,16,2,20.52,209.89
+Transport & Licensing,13,1,8,1,14.13,129.95
+Travel & Immigration,15,3,22,7,19.59,63.42
+Transport & Licensing,11,0,17,4,16.71,100.12
+Identity & Civil Registration,15,0,21,2,6.5,81.41
+Administrative & Certification,15,5,4,1,15.3,66.64
+Travel & Immigration,16,5,13,3,21.25,101.83
+Identity & Civil Registration,16,1,12,6,12.69,23.03
+Administrative & Certification,15,0,11,7,14.24,28.41
+Transport & Licensing,10,4,36,4,15.24,207.75
+Identity & Civil Registration,14,5,12,5,14.29,38.72
+Identity & Civil Registration,14,1,8,6,12.93,15.66
+Identity & Civil Registration,10,3,14,7,17.63,46.12
+Civil Registration,14,1,2,2,11.77,16.03
+Identity & Civil Registration,10,4,44,7,14.33,136.44
+Transport & Licensing,12,2,25,4,18.65,143.06
+Travel & Immigration,15,0,24,7,21.29,90.49
+Administrative & Certification,9,1,40,1,9.88,507.68
+Transport & Licensing,11,3,45,1,18.44,1057.76
+Transport & Licensing,15,4,16,7,21.58,60.95
+Travel & Immigration,12,0,12,5,20.7,74.15
+Identity & Civil Registration,16,5,27,2,14.26,206.96
+Identity & Civil Registration,8,3,19,7,14.38,41.61
+Transport & Licensing,14,5,16,1,18.88,320.97
+Identity & Civil Registration,15,5,12,5,12.68,32.89
+Identity & Civil Registration,16,0,14,2,13.39,99.52
+Civil Registration,9,0,42,1,8.62,541.45
+Administrative & Certification,16,4,8,6,7.4,16.47
+Travel & Immigration,11,1,19,6,18.86,80.56
+Transport & Licensing,11,0,29,1,15.88,678.51
+Travel & Immigration,11,2,19,1,23.89,579.6
+Identity & Civil Registration,13,5,28,5,15.18,112.14
+Civil Registration,13,4,12,1,9.99,165.54
+Identity & Civil Registration,12,3,10,6,12.4,28.02
+Transport & Licensing,8,1,2,7,19.02,1.98
+Identity & Civil Registration,16,2,10,6,16.48,24.17
+Civil Registration,9,4,34,2,12.06,308.81
+Administrative & Certification,8,0,8,2,9.03,43.26
+Travel & Immigration,13,3,11,5,22.47,59.27
+Travel & Immigration,11,0,45,1,17.81,1184.77
+Travel & Immigration,13,1,8,4,20.86,50.73
+Transport & Licensing,15,1,13,4,21.0,66.02
+Civil Registration,8,4,26,6,12.45,62.08
+Transport & Licensing,10,5,42,2,14.29,417.02
+Administrative & Certification,12,0,5,6,10.9,8.33
+Travel & Immigration,15,4,7,5,18.97,38.98
+Travel & Immigration,13,3,3,2,16.93,31.72
+Identity & Civil Registration,11,5,37,3,15.54,261.85
+Civil Registration,13,5,14,1,14.46,262.24
+Administrative & Certification,16,0,5,4,9.32,16.57
+Travel & Immigration,12,4,12,2,19.17,161.39
+Civil Registration,15,3,2,1,9.88,18.56
+Travel & Immigration,15,0,16,4,19.67,93.26
+Travel & Immigration,10,1,16,4,18.76,103.1
+Travel & Immigration,10,5,15,1,17.78,365.62
+Transport & Licensing,14,3,26,2,20.16,258.17
+Civil Registration,9,2,31,1,13.03,518.88
+Transport & Licensing,11,1,12,5,17.26,53.81
+Travel & Immigration,10,5,13,3,21.94,132.24
+Administrative & Certification,13,1,10,1,11.7,138.5
+Identity & Civil Registration,10,0,29,2,13.09,284.05
+Identity & Civil Registration,13,3,21,7,14.6,55.11
+Travel & Immigration,16,5,9,2,19.41,87.84
+Travel & Immigration,15,1,2,5,20.96,9.66
+Transport & Licensing,16,1,27,4,16.75,110.19
+Travel & Immigration,8,2,0,2,19.16,2.27
+Administrative & Certification,12,1,14,3,7.08,39.67
+Travel & Immigration,9,3,28,1,20.32,721.65
+Identity & Civil Registration,16,1,4,6,13.55,9.44
+Identity & Civil Registration,14,0,10,3,9.84,37.82
+Administrative & Certification,10,1,23,4,11.12,90.24
+Identity & Civil Registration,13,5,4,2,16.12,40.46
+Administrative & Certification,13,5,31,6,15.56,111.48
+Civil Registration,12,3,17,2,11.14,114.81
+Identity & Civil Registration,12,2,29,4,12.81,108.58
+Civil Registration,8,4,2,7,9.56,3.26
+Transport & Licensing,12,1,13,5,16.46,56.83
+Travel & Immigration,11,3,19,5,20.45,103.01
+Transport & Licensing,15,4,26,7,14.22,61.74
+Transport & Licensing,15,4,32,2,15.62,291.67
+Travel & Immigration,14,1,13,7,15.65,21.66
+Transport & Licensing,8,4,9,4,18.04,49.59
+Administrative & Certification,15,3,19,3,8.3,51.52
+Travel & Immigration,11,5,17,2,19.92,234.65
+Identity & Civil Registration,11,1,12,6,10.86,32.19
+Travel & Immigration,16,3,16,7,18.72,45.96
+Administrative & Certification,15,4,12,5,9.38,23.15
+Civil Registration,8,1,7,1,11.98,77.72
+Administrative & Certification,11,4,26,4,11.06,106.63
+Travel & Immigration,14,0,21,6,23.17,94.04
+Transport & Licensing,12,4,29,3,17.61,239.18
+Civil Registration,10,3,12,6,14.12,40.1
+Administrative & Certification,12,1,21,5,13.18,70.18
+Identity & Civil Registration,15,0,0,1,15.25,0.0
+Civil Registration,10,4,9,4,11.92,41.49
+Travel & Immigration,14,1,4,2,22.22,45.29
+Travel & Immigration,14,2,13,4,22.36,68.14
+Travel & Immigration,15,0,17,3,21.43,133.71
+Identity & Civil Registration,10,5,16,6,10.8,40.3
+Civil Registration,9,3,41,7,10.15,81.69
+Identity & Civil Registration,12,5,5,4,13.4,17.09
+Travel & Immigration,12,0,19,4,21.72,146.13
+Civil Registration,11,1,42,5,11.95,131.84
+Travel & Immigration,15,3,22,5,22.5,96.66
+Travel & Immigration,15,3,15,5,22.89,66.63
+Transport & Licensing,10,4,26,6,18.64,123.47
+Travel & Immigration,15,5,15,7,22.65,53.87
+Transport & Licensing,10,4,34,6,13.72,118.87
+Travel & Immigration,11,0,29,1,21.06,901.32
+Transport & Licensing,8,1,2,4,14.66,6.03
+Transport & Licensing,11,5,12,4,12.37,50.47
+Civil Registration,16,3,6,4,11.37,18.45
+Civil Registration,11,5,21,4,14.91,103.69
+Transport & Licensing,14,3,21,6,17.01,59.12
+Civil Registration,8,0,6,3,16.44,37.01
+Travel & Immigration,13,2,18,2,20.39,220.92
+Identity & Civil Registration,11,4,11,4,19.39,77.51
+Travel & Immigration,14,3,25,6,20.39,88.49
+Travel & Immigration,16,0,15,3,20.05,116.03
+Transport & Licensing,12,1,6,1,13.19,95.6
+Travel & Immigration,8,5,8,7,22.44,28.79
+Civil Registration,12,5,22,2,10.9,157.95
+Administrative & Certification,9,4,40,5,8.58,108.31
+Travel & Immigration,12,0,11,6,22.82,56.84
+Administrative & Certification,8,3,23,2,12.55,144.29
+Transport & Licensing,13,4,25,3,18.49,218.03
+Travel & Immigration,10,3,21,2,19.2,251.87
+Administrative & Certification,9,3,34,2,9.89,219.69
+Identity & Civil Registration,8,2,12,2,13.87,80.26
+Administrative & Certification,15,1,19,2,11.72,111.2
+Administrative & Certification,15,1,6,4,13.42,23.9
+Travel & Immigration,15,4,10,4,20.81,57.51
+Transport & Licensing,8,0,4,1,20.34,90.82
+Travel & Immigration,11,0,14,6,21.97,80.04
+Civil Registration,16,2,16,5,11.48,37.04
+Transport & Licensing,13,4,13,1,17.82,321.09
+Civil Registration,9,3,30,6,15.75,107.36
+Civil Registration,9,3,37,1,16.4,772.93
+Travel & Immigration,10,3,40,4,22.61,294.15
+Administrative & Certification,16,0,0,4,10.06,0.0
+Civil Registration,9,1,28,4,11.52,104.74
+Travel & Immigration,16,0,16,7,21.27,59.55
+Identity & Civil Registration,14,4,15,7,17.68,46.22
+Identity & Civil Registration,16,4,17,2,14.95,150.43
+Identity & Civil Registration,15,1,17,5,15.0,48.84
+Identity & Civil Registration,10,1,21,7,14.11,59.55
+Administrative & Certification,15,1,20,6,9.28,35.55
+Administrative & Certification,9,5,36,7,9.64,73.08
+Administrative & Certification,10,2,10,4,10.3,32.34
+Identity & Civil Registration,9,4,14,2,17.78,184.83
+Identity & Civil Registration,9,2,13,4,13.47,58.48
+Civil Registration,8,4,5,6,12.12,7.84
+Travel & Immigration,9,3,14,7,18.1,44.89
+Civil Registration,9,1,12,5,13.58,43.22
+Travel & Immigration,11,5,24,5,23.01,154.09
+Identity & Civil Registration,8,4,22,4,17.57,109.81
+Transport & Licensing,8,4,15,3,16.45,96.44
+Civil Registration,16,5,5,3,13.26,15.76
+Identity & Civil Registration,8,1,15,4,13.66,57.82
+Transport & Licensing,8,0,5,6,17.16,11.9
+Administrative & Certification,8,3,18,4,10.69,49.72
+Identity & Civil Registration,9,1,11,6,14.13,34.02
+Travel & Immigration,12,2,8,1,20.3,194.23
+Administrative & Certification,15,1,18,6,10.99,36.81
+Transport & Licensing,14,2,19,4,15.35,72.04
+Administrative & Certification,13,2,15,7,9.47,25.44
+Travel & Immigration,8,2,3,4,23.76,15.67
+Civil Registration,14,4,10,4,17.96,48.48
+Transport & Licensing,8,3,9,1,13.35,115.34
+Identity & Civil Registration,13,2,21,6,11.23,52.17
+Civil Registration,11,0,13,5,9.89,39.8
+Transport & Licensing,15,3,19,7,15.77,48.5
+Transport & Licensing,10,1,27,1,17.97,616.91
+Identity & Civil Registration,13,1,24,2,15.3,219.64
+Travel & Immigration,11,2,11,7,20.38,43.11
+Civil Registration,12,0,18,1,13.16,329.59
+Travel & Immigration,16,2,24,4,18.48,106.11
+Administrative & Certification,14,1,18,3,9.46,58.7
+Identity & Civil Registration,11,5,26,7,13.96,71.11
+Administrative & Certification,12,5,0,6,6.51,2.16
+Travel & Immigration,14,0,26,7,17.45,79.46
+Transport & Licensing,11,3,11,3,13.53,61.31
+Travel & Immigration,9,3,12,5,21.68,70.16
+Civil Registration,12,2,24,5,12.54,73.71
+Transport & Licensing,8,2,5,7,17.34,12.76
+Transport & Licensing,9,4,42,1,11.95,746.77
+Identity & Civil Registration,11,2,10,7,10.74,16.24
+Transport & Licensing,15,0,25,3,17.46,168.3
+Transport & Licensing,15,2,6,1,9.89,59.86
+Civil Registration,10,1,30,5,14.69,113.05
+Administrative & Certification,11,2,13,6,5.99,15.45
+Transport & Licensing,9,1,33,1,17.86,751.39
+Civil Registration,14,0,10,1,10.05,115.89
+Identity & Civil Registration,10,5,42,7,16.31,141.6
+Transport & Licensing,15,0,11,7,23.06,38.14
+Civil Registration,15,4,21,2,7.0,85.97
+Transport & Licensing,14,4,10,7,17.53,26.71
+Travel & Immigration,10,3,38,7,16.02,120.78
+Travel & Immigration,16,5,1,7,20.94,0.5
+Identity & Civil Registration,14,0,18,2,13.55,140.54
+Transport & Licensing,13,1,17,5,16.29,65.88
+Identity & Civil Registration,15,1,11,7,11.99,20.85
+Travel & Immigration,15,3,12,7,21.72,36.42
+Administrative & Certification,8,3,12,5,6.81,17.1
+Administrative & Certification,15,5,14,2,12.73,95.19
+Administrative & Certification,14,2,5,1,9.1,39.79
+Administrative & Certification,9,1,21,2,6.91,98.07
+Travel & Immigration,10,5,34,1,23.51,1100.83
+Civil Registration,14,4,0,2,11.85,0.0
+Administrative & Certification,9,4,34,1,14.2,713.79
+Administrative & Certification,12,2,20,6,12.69,56.73
+Administrative & Certification,14,2,6,5,8.24,5.07
+Transport & Licensing,13,2,9,4,15.81,42.65
+Identity & Civil Registration,16,4,8,6,14.27,21.08
+Travel & Immigration,9,1,31,3,23.36,312.08
+Travel & Immigration,10,5,27,3,20.96,269.44
+Administrative & Certification,16,1,13,2,10.39,63.75
+Civil Registration,13,2,25,4,11.56,83.06
+Civil Registration,10,1,28,2,11.89,213.51
+Identity & Civil Registration,10,3,4,5,16.87,16.43
+Administrative & Certification,11,4,17,7,10.01,34.93
+Transport & Licensing,12,5,18,4,15.13,87.09
+Identity & Civil Registration,10,4,16,3,12.76,103.45
+Travel & Immigration,13,1,16,5,18.78,80.18
+Travel & Immigration,12,1,9,6,16.92,30.59
+Travel & Immigration,13,5,19,4,18.35,116.23
+Administrative & Certification,9,2,21,2,13.3,176.73
+Identity & Civil Registration,13,0,9,5,13.55,38.15
+Civil Registration,16,4,5,2,13.55,38.39
+Identity & Civil Registration,9,3,43,7,8.55,69.29
+Civil Registration,10,0,22,3,13.25,141.54
+Administrative & Certification,14,4,20,3,9.65,74.27
+Administrative & Certification,13,3,20,6,8.94,39.85
+Identity & Civil Registration,14,3,3,1,14.4,41.14
+Transport & Licensing,13,5,13,2,14.91,125.49
+Civil Registration,14,2,26,1,7.33,188.45
+Identity & Civil Registration,13,2,24,3,16.03,157.91
+Civil Registration,8,3,8,4,12.53,26.98
+Identity & Civil Registration,14,1,19,2,13.31,128.42
+Travel & Immigration,12,0,23,3,17.87,191.69
+Administrative & Certification,8,5,16,6,6.77,18.23
+Travel & Immigration,11,1,35,7,20.49,133.21
+Transport & Licensing,11,3,5,1,19.55,123.08
+Travel & Immigration,8,1,5,5,20.45,20.59
+Identity & Civil Registration,16,1,18,1,10.96,193.95
+Identity & Civil Registration,10,3,7,4,14.5,30.35
+Civil Registration,10,4,41,7,11.88,108.59
+Civil Registration,11,2,23,6,13.9,71.81
+Administrative & Certification,15,0,17,2,11.33,109.87
+Administrative & Certification,14,1,9,2,5.0,23.27
+Administrative & Certification,14,0,12,6,11.2,29.03
+Transport & Licensing,10,5,8,6,13.79,26.01
+Travel & Immigration,15,1,19,2,16.87,165.72
+Transport & Licensing,15,2,14,1,15.59,215.64
+Travel & Immigration,12,0,13,4,20.9,97.58
+Transport & Licensing,12,2,23,5,12.39,70.41
+Transport & Licensing,8,5,0,4,17.55,2.9
+Transport & Licensing,14,2,21,7,17.68,48.46
+Transport & Licensing,16,3,20,6,16.1,54.4
+Identity & Civil Registration,12,1,11,6,12.09,27.34
+Transport & Licensing,12,0,10,1,13.85,188.28
+Civil Registration,12,4,26,6,14.26,90.46
+Transport & Licensing,8,0,10,6,12.68,25.13
+Travel & Immigration,13,2,3,3,22.34,28.15
+Administrative & Certification,14,1,11,5,9.64,21.45
+Civil Registration,16,0,0,6,11.79,0.0
+Administrative & Certification,16,3,23,7,6.24,22.03
+Administrative & Certification,12,5,6,4,9.68,14.38
+Civil Registration,16,0,6,1,13.35,91.39
+Travel & Immigration,12,4,28,5,17.06,139.34
+Travel & Immigration,13,3,13,5,21.1,67.82
+Transport & Licensing,13,4,20,1,16.2,452.77
+Transport & Licensing,16,0,10,6,14.58,28.21
+Administrative & Certification,14,5,20,2,11.88,126.39
+Civil Registration,9,0,13,7,7.16,20.98
+Travel & Immigration,8,5,3,4,20.76,12.73
+Travel & Immigration,11,3,15,3,23.56,149.61
+Administrative & Certification,12,2,32,1,13.17,509.3
+Civil Registration,14,0,9,1,12.86,131.31
+Travel & Immigration,12,3,27,6,19.34,111.13
+Identity & Civil Registration,12,0,25,3,12.6,149.03
+Administrative & Certification,16,3,5,6,9.33,3.95
+Civil Registration,11,4,44,2,13.2,432.3
+Civil Registration,12,1,7,7,10.22,11.26
+Travel & Immigration,13,1,9,7,21.67,33.91
+Travel & Immigration,12,1,6,1,24.69,180.91
+Administrative & Certification,16,1,13,5,9.86,30.93
+Travel & Immigration,16,0,16,7,17.04,38.76
+Travel & Immigration,12,1,20,3,17.04,134.99
+Identity & Civil Registration,12,3,14,1,15.71,262.98
+Identity & Civil Registration,13,1,7,7,13.87,21.13
+Civil Registration,9,4,14,4,13.93,71.61
+Administrative & Certification,11,4,26,1,8.83,341.87
+Administrative & Certification,9,4,40,6,11.83,120.79
+Transport & Licensing,9,3,12,5,15.65,47.86
+Transport & Licensing,8,1,10,1,14.39,139.09
+Civil Registration,13,5,30,2,11.12,220.97
+Identity & Civil Registration,8,1,15,1,11.37,166.04
+Identity & Civil Registration,13,2,10,7,18.38,31.64
+Civil Registration,11,2,25,1,11.79,371.88
+Civil Registration,11,4,12,6,13.42,39.23
+Identity & Civil Registration,14,3,1,4,12.82,6.31
+Civil Registration,12,4,28,5,9.69,81.37
+Identity & Civil Registration,14,5,21,6,13.49,54.28
+Transport & Licensing,14,2,17,7,18.42,45.49
+Administrative & Certification,8,5,9,1,8.85,87.83
+Transport & Licensing,9,1,35,1,14.08,632.65
+Travel & Immigration,13,5,12,1,20.34,314.36
+Travel & Immigration,16,1,12,5,21.1,52.38
+Civil Registration,9,5,22,4,15.61,121.32
+Identity & Civil Registration,8,2,1,1,14.78,12.51
+Travel & Immigration,16,5,9,2,21.42,102.13
+Travel & Immigration,16,0,23,4,21.58,141.2
+Identity & Civil Registration,9,2,28,6,11.46,67.58
+Travel & Immigration,11,5,29,3,17.88,236.67
+Civil Registration,13,0,8,7,9.62,21.11
+Identity & Civil Registration,9,1,39,7,11.07,79.09
+Transport & Licensing,10,0,20,6,17.75,89.14
+Travel & Immigration,11,1,9,4,20.64,53.1
+Transport & Licensing,13,2,6,7,16.17,20.37
+Transport & Licensing,10,3,24,6,10.3,52.95
+Administrative & Certification,11,1,9,4,14.52,42.24
+Administrative & Certification,10,0,38,4,8.03,114.77
+Transport & Licensing,14,1,6,6,20.51,25.29
+Administrative & Certification,9,5,11,4,6.81,24.01
+Travel & Immigration,10,5,17,2,18.21,211.82
+Administrative & Certification,10,1,40,7,5.15,41.96
+Transport & Licensing,16,1,9,1,16.8,150.97
+Transport & Licensing,16,0,1,5,13.58,1.58
+Administrative & Certification,12,5,27,5,7.64,60.72
+Travel & Immigration,9,4,32,5,16.98,160.12
+Transport & Licensing,14,4,6,1,17.71,121.38
+Civil Registration,12,1,18,4,13.57,73.42
+Administrative & Certification,15,3,5,7,13.99,8.34
+Transport & Licensing,11,0,36,2,14.49,388.43
+Transport & Licensing,16,4,21,5,16.48,81.07
+Travel & Immigration,15,3,1,7,17.16,0.5
+Administrative & Certification,10,1,17,7,9.26,26.39
+Identity & Civil Registration,14,4,14,4,12.86,55.48
+Identity & Civil Registration,10,3,32,3,15.02,208.64
+Travel & Immigration,11,2,35,5,22.24,203.5
+Transport & Licensing,10,1,19,4,18.18,114.19
+Administrative & Certification,14,0,12,5,8.15,18.13
+Travel & Immigration,10,5,12,6,22.2,56.61
+Transport & Licensing,13,1,28,5,15.9,108.11
+Travel & Immigration,13,1,16,2,19.29,188.67
+Administrative & Certification,14,4,19,6,8.44,29.84
+Transport & Licensing,16,1,6,4,14.77,23.66
+Travel & Immigration,8,2,9,7,23.83,31.62
+Administrative & Certification,16,4,19,5,10.68,45.63
+Identity & Civil Registration,8,3,14,7,14.38,27.71
+Administrative & Certification,12,3,14,7,9.42,21.33
+Identity & Civil Registration,11,0,33,7,19.38,146.96
+Civil Registration,13,2,12,6,14.87,33.43
+Administrative & Certification,14,2,19,5,8.41,30.33
+Transport & Licensing,15,3,23,1,15.4,347.63
+Administrative & Certification,11,0,36,3,9.53,173.24
+Transport & Licensing,16,0,5,4,16.32,21.07
+Transport & Licensing,10,4,9,6,14.46,32.52
+Civil Registration,9,4,37,5,12.97,148.06
+Identity & Civil Registration,11,4,12,4,17.19,80.35
+Identity & Civil Registration,12,1,18,2,11.11,119.34
+Civil Registration,14,5,8,6,9.52,21.34
+Identity & Civil Registration,15,1,21,4,12.94,69.66
+Travel & Immigration,10,3,31,1,19.04,751.71
+Transport & Licensing,10,0,22,2,20.4,333.55
+Administrative & Certification,16,5,3,7,12.2,4.52
+Travel & Immigration,11,1,12,1,22.08,333.64
+Administrative & Certification,10,4,33,3,9.42,157.21
+Administrative & Certification,16,1,24,4,9.37,57.06
+Administrative & Certification,12,4,16,1,6.81,149.28
+Travel & Immigration,16,2,18,2,21.72,192.87
+Civil Registration,16,0,18,7,13.08,39.39
+Administrative & Certification,16,1,13,5,12.83,33.71
+Civil Registration,13,4,21,2,11.54,171.01
+Travel & Immigration,15,1,21,2,19.69,202.91
+Identity & Civil Registration,16,1,29,3,14.37,132.79
+Transport & Licensing,10,3,27,6,17.96,106.42
+Transport & Licensing,8,1,1,6,12.77,4.03
+Identity & Civil Registration,10,0,23,2,15.62,266.68
+Civil Registration,13,3,20,6,11.95,52.22
+Travel & Immigration,12,4,16,7,17.67,60.67
+Travel & Immigration,8,4,15,2,15.41,127.8
+Administrative & Certification,13,5,4,1,9.7,50.49
+Civil Registration,9,0,9,7,15.18,33.16
+Administrative & Certification,12,2,11,4,13.68,49.26
+Travel & Immigration,13,1,7,6,20.78,31.39
+Administrative & Certification,13,5,7,3,14.32,41.9
+Civil Registration,11,3,10,3,11.91,48.01
+Identity & Civil Registration,11,0,25,2,16.1,297.01
+Identity & Civil Registration,14,4,17,2,13.01,126.86
+Civil Registration,14,0,18,4,10.87,53.9
+Administrative & Certification,15,1,2,1,8.51,14.79
+Identity & Civil Registration,11,4,15,6,9.47,32.92
+Civil Registration,11,3,42,4,14.83,199.96
+Identity & Civil Registration,10,4,26,7,12.59,76.11
+Administrative & Certification,12,3,6,4,8.24,11.35
+Transport & Licensing,9,5,17,3,13.4,106.73
+Transport & Licensing,11,3,23,4,15.55,114.14
+Transport & Licensing,9,0,27,2,19.88,399.97
+Transport & Licensing,12,0,23,6,20.61,109.67
+Transport & Licensing,15,4,24,6,12.35,61.87
+Identity & Civil Registration,16,0,21,2,13.22,152.35
+Administrative & Certification,12,2,5,5,7.72,9.03
+Transport & Licensing,8,0,16,4,18.17,85.32
+Transport & Licensing,10,1,23,2,16.63,242.45
+Civil Registration,8,3,18,1,10.6,183.52
+Administrative & Certification,14,1,7,6,10.16,15.7
+Civil Registration,16,2,22,2,10.95,119.36
+Identity & Civil Registration,12,5,17,4,17.55,99.58
+Administrative & Certification,9,0,37,2,11.2,311.3
+Civil Registration,8,0,12,5,13.47,35.32
+Identity & Civil Registration,16,1,21,1,8.13,168.61
+Transport & Licensing,10,4,32,3,15.85,252.89
+Civil Registration,9,2,10,4,16.58,51.18
+Administrative & Certification,9,3,13,4,12.92,54.7
+Travel & Immigration,10,0,28,5,15.94,136.98
+Identity & Civil Registration,13,4,22,2,13.31,201.57
+Administrative & Certification,16,0,14,4,7.36,29.53
+Travel & Immigration,10,4,47,6,23.76,288.35
+Civil Registration,14,0,6,3,12.54,28.36
+Transport & Licensing,8,5,12,2,14.31,86.54
+Travel & Immigration,8,1,9,6,20.08,32.11
+Identity & Civil Registration,8,1,16,6,8.26,19.48
+Transport & Licensing,16,2,24,5,13.61,67.12
+Travel & Immigration,13,0,30,6,20.08,145.01
+Transport & Licensing,15,0,20,6,17.86,66.43
+Administrative & Certification,8,3,28,6,5.73,30.98
+Transport & Licensing,8,1,0,4,15.16,2.95
+Transport & Licensing,15,2,20,1,18.22,353.93
+Civil Registration,8,4,13,5,8.81,26.93
+Civil Registration,9,0,27,2,12.5,247.49
+Travel & Immigration,12,2,8,6,20.15,37.32
+Administrative & Certification,13,1,11,4,13.77,49.28
+Travel & Immigration,10,2,20,7,19.49,75.66
+Civil Registration,12,1,15,5,11.62,43.85
+Transport & Licensing,14,0,15,4,17.88,72.27
+Administrative & Certification,11,0,14,7,7.08,24.58
+Administrative & Certification,11,5,35,4,9.51,118.51
+Civil Registration,8,0,23,3,11.0,98.44
+Transport & Licensing,12,4,18,3,15.69,132.72
+Travel & Immigration,15,5,17,7,21.87,55.8
+Travel & Immigration,13,2,16,6,21.22,68.85
+Civil Registration,16,1,11,2,10.35,53.98
+Identity & Civil Registration,9,4,47,4,14.3,254.38
+Civil Registration,8,5,15,3,15.28,80.13
+Travel & Immigration,12,0,17,5,18.17,87.29
+Administrative & Certification,9,5,22,1,10.32,312.9
+Administrative & Certification,13,5,24,5,9.58,61.16
+Identity & Civil Registration,16,0,21,6,13.86,63.29
+Transport & Licensing,11,0,47,2,12.41,432.24
+Identity & Civil Registration,12,4,17,2,17.1,198.85
+Transport & Licensing,14,0,11,5,14.3,35.01
+Civil Registration,9,3,27,2,14.26,244.35
+Travel & Immigration,16,0,18,7,18.63,57.61
+Transport & Licensing,9,4,30,6,14.62,114.08
+Travel & Immigration,15,1,15,7,22.67,55.46
+Administrative & Certification,13,0,24,4,12.19,100.08
+Travel & Immigration,9,0,19,7,20.46,89.44
+Administrative & Certification,14,1,10,1,11.67,108.69
+Transport & Licensing,9,3,20,3,15.37,131.17
+Civil Registration,13,0,24,1,11.98,399.37
+Transport & Licensing,16,4,24,5,14.54,83.45
+Travel & Immigration,16,3,15,4,21.99,83.1
+Travel & Immigration,15,1,20,3,18.47,122.96
+Identity & Civil Registration,12,5,17,3,17.27,130.73
+Identity & Civil Registration,13,3,12,5,13.31,37.03
+Travel & Immigration,10,4,29,2,20.05,431.17
+Identity & Civil Registration,16,1,14,4,15.67,51.23
+Administrative & Certification,12,4,3,5,10.05,0.5
+Administrative & Certification,14,3,17,2,9.34,83.53
+Transport & Licensing,11,5,38,2,15.93,418.75
+Transport & Licensing,14,2,7,3,17.97,37.98
+Travel & Immigration,10,4,41,5,18.54,229.93
+Identity & Civil Registration,14,2,7,2,13.72,46.36
+Civil Registration,8,0,24,3,12.02,107.43
+Travel & Immigration,8,0,18,4,21.9,114.91
+Administrative & Certification,11,5,35,2,9.78,231.6
+Civil Registration,12,4,2,4,15.98,15.79
+Travel & Immigration,14,2,19,1,19.66,368.81
+Civil Registration,11,4,34,1,11.48,577.46
+Identity & Civil Registration,8,0,28,2,13.62,218.74
+Identity & Civil Registration,10,0,38,3,11.1,211.57
+Civil Registration,11,3,30,1,9.72,373.21
+Identity & Civil Registration,12,3,19,7,12.83,45.38
+Identity & Civil Registration,13,5,13,3,16.5,95.06
+Civil Registration,10,4,14,6,11.93,43.14
+Civil Registration,13,1,29,7,10.93,56.61
+Travel & Immigration,13,4,11,6,22.7,59.32
+Identity & Civil Registration,14,2,16,6,17.41,48.87
+Civil Registration,12,4,11,1,14.76,228.94
+Travel & Immigration,15,1,12,3,18.12,70.52
+Administrative & Certification,9,0,43,6,8.91,99.34
+Transport & Licensing,14,0,20,5,19.99,88.35
+Administrative & Certification,8,5,19,1,10.53,217.64
+Civil Registration,8,0,4,4,11.41,12.0
+Travel & Immigration,15,5,8,6,21.58,34.75
+Travel & Immigration,12,4,14,6,22.22,73.14
+Administrative & Certification,13,0,17,3,8.74,68.24
+Administrative & Certification,13,5,3,2,10.48,19.69
+Administrative & Certification,14,0,9,3,12.04,41.76
+Transport & Licensing,10,0,18,3,13.45,118.41
+Travel & Immigration,9,3,34,3,20.03,297.08
+Travel & Immigration,8,1,7,3,17.55,37.85
+Administrative & Certification,15,1,18,4,7.84,34.2
+Civil Registration,10,1,41,1,10.76,568.87
+Civil Registration,13,3,22,2,13.05,174.52
+Administrative & Certification,12,0,24,3,9.29,107.41
+Civil Registration,9,1,15,2,10.57,99.8
+Civil Registration,11,3,17,7,12.11,36.58
+Travel & Immigration,8,2,10,5,17.48,28.37
+Civil Registration,9,4,32,7,12.94,91.04
+Administrative & Certification,9,1,40,4,12.49,159.04
+Administrative & Certification,15,3,18,1,9.83,173.31
+Civil Registration,13,4,22,7,11.55,51.52
+Travel & Immigration,16,2,17,4,20.82,83.55
+Administrative & Certification,11,1,16,5,5.54,27.06
+Transport & Licensing,9,3,16,3,17.18,124.03
+Civil Registration,13,3,6,4,18.82,30.38
+Travel & Immigration,16,0,14,4,19.73,79.58
+Transport & Licensing,12,3,9,2,15.74,82.05
+Transport & Licensing,8,0,15,4,17.64,76.49
+Identity & Civil Registration,10,3,27,6,17.62,108.37
+Civil Registration,16,5,29,1,14.14,432.29
+Administrative & Certification,12,3,7,1,5.26,46.18
+Civil Registration,16,4,4,6,13.24,8.92
+Civil Registration,12,1,25,4,17.66,135.87
+Civil Registration,8,5,2,7,13.37,3.23
+Identity & Civil Registration,15,4,13,5,11.46,36.11
+Identity & Civil Registration,14,5,20,5,14.62,62.44
+Civil Registration,14,4,23,7,9.18,34.21
+Administrative & Certification,16,3,8,5,12.71,19.77
+Identity & Civil Registration,9,3,17,3,11.9,84.69
+Civil Registration,16,5,23,4,12.16,74.07
+Identity & Civil Registration,10,5,33,2,12.11,282.74
+Travel & Immigration,16,2,5,3,18.8,33.94
+Civil Registration,9,0,9,5,15.27,41.4
+Transport & Licensing,12,0,3,2,16.23,33.35
+Travel & Immigration,15,1,16,5,18.77,60.53
+Transport & Licensing,8,0,9,5,13.48,26.0
+Transport & Licensing,8,1,20,3,11.88,78.28
+Travel & Immigration,15,0,10,1,17.25,195.37
+Administrative & Certification,8,5,23,5,10.25,53.16
+Travel & Immigration,13,0,10,6,22.16,49.76
+Administrative & Certification,16,3,13,6,8.77,17.1
+Administrative & Certification,13,2,19,3,13.46,104.98
+Travel & Immigration,12,1,8,5,18.42,33.37
+Transport & Licensing,11,4,23,3,15.48,178.11
+Civil Registration,13,5,12,3,9.62,50.4
+Administrative & Certification,13,4,17,3,12.18,97.75
+Transport & Licensing,12,5,17,2,20.61,223.54
+Administrative & Certification,9,3,11,7,6.12,8.22
+Civil Registration,13,4,5,5,11.24,17.34
+Transport & Licensing,14,0,8,2,18.78,80.23
+Travel & Immigration,14,5,6,7,16.82,17.07
+Identity & Civil Registration,8,4,0,2,15.25,2.79
+Identity & Civil Registration,14,1,2,5,16.69,1.24
+Travel & Immigration,14,2,13,2,20.17,131.49
+Civil Registration,9,3,39,3,13.21,223.83
+Identity & Civil Registration,15,0,20,5,17.87,87.83
+Travel & Immigration,12,4,15,7,24.29,76.3
+Transport & Licensing,12,1,25,7,15.86,64.75
+Civil Registration,14,0,8,7,10.83,19.44
+Administrative & Certification,12,1,24,2,7.98,118.2
+Transport & Licensing,12,5,5,1,18.15,115.74
+Travel & Immigration,10,1,23,7,16.98,73.32
+Administrative & Certification,16,3,11,7,9.44,19.7
+Travel & Immigration,16,4,32,2,20.23,372.96
+Identity & Civil Registration,9,0,45,1,12.89,852.88
+Identity & Civil Registration,14,4,13,5,14.62,46.08
+Administrative & Certification,8,1,20,1,15.64,306.72
+Administrative & Certification,11,4,9,1,9.73,126.63
+Transport & Licensing,16,1,28,7,15.04,63.06
+Identity & Civil Registration,9,0,19,4,16.23,111.98
+Civil Registration,11,4,18,1,12.53,328.97
+Identity & Civil Registration,9,4,41,5,17.17,214.63
+Identity & Civil Registration,14,5,25,3,14.36,133.8
+Civil Registration,12,4,11,4,11.45,46.09
+Travel & Immigration,13,2,19,7,16.08,56.29
+Identity & Civil Registration,16,1,23,2,10.44,119.49
+Administrative & Certification,12,1,23,5,5.96,33.08
+Travel & Immigration,14,3,11,6,20.83,39.82
+Civil Registration,8,2,22,3,9.0,63.36
+Travel & Immigration,9,2,16,7,22.76,74.02
+Transport & Licensing,16,1,19,4,16.07,75.34
+Civil Registration,15,2,7,4,11.46,23.16
+Identity & Civil Registration,13,1,10,7,12.14,19.59
+Identity & Civil Registration,11,0,38,5,15.37,179.45
+Administrative & Certification,9,0,26,7,8.23,46.61
+Identity & Civil Registration,15,3,27,6,11.83,59.31
+Transport & Licensing,15,2,10,5,18.61,39.57
+Civil Registration,10,0,31,2,12.78,291.71
+Transport & Licensing,13,3,27,3,15.48,165.22
+Identity & Civil Registration,13,0,24,7,15.41,77.74
+Administrative & Certification,12,0,18,5,10.02,54.22
+Transport & Licensing,16,0,27,2,16.84,258.51
+Travel & Immigration,9,2,24,3,18.2,187.35
+Civil Registration,10,5,21,6,16.55,83.37
+Administrative & Certification,8,1,1,2,8.72,4.75
+Civil Registration,14,1,17,1,15.42,261.15
+Travel & Immigration,13,1,8,6,19.58,34.6
+Civil Registration,16,2,5,3,13.78,23.83
+Civil Registration,12,4,16,6,13.62,60.95
+Travel & Immigration,9,1,20,4,22.52,142.01
+Identity & Civil Registration,12,3,5,7,12.15,8.29
+Identity & Civil Registration,8,5,25,4,16.37,112.69
+Civil Registration,14,5,23,7,16.06,58.29
+Identity & Civil Registration,14,3,28,6,13.43,65.58
+Travel & Immigration,15,4,12,2,20.08,137.99
+Administrative & Certification,11,5,18,7,8.85,36.27
+Identity & Civil Registration,10,4,22,6,13.24,73.49
+Identity & Civil Registration,8,1,1,1,17.77,18.2
+Identity & Civil Registration,11,0,10,1,11.79,172.22
+Travel & Immigration,12,0,28,2,17.93,349.55
+Civil Registration,14,5,14,1,15.54,230.55
+Travel & Immigration,14,3,6,3,21.37,40.61
+Identity & Civil Registration,9,1,37,7,18.66,136.1
+Civil Registration,10,2,31,4,11.01,114.43
+Travel & Immigration,12,1,27,1,20.28,656.09
+Travel & Immigration,11,4,27,4,18.55,188.16
+Travel & Immigration,8,3,14,2,20.32,139.72
+Transport & Licensing,15,5,8,6,12.1,21.37
+Travel & Immigration,14,1,18,1,21.51,377.86
+Administrative & Certification,12,2,11,6,10.71,22.62
+Travel & Immigration,10,0,15,4,19.87,106.79
+Civil Registration,15,5,21,1,11.14,249.14
+Civil Registration,8,3,13,5,10.03,25.55
+Civil Registration,12,3,7,4,13.6,28.9
+Travel & Immigration,15,2,6,6,17.42,17.08
+Civil Registration,16,1,6,5,13.13,13.68
+Administrative & Certification,10,5,19,6,14.56,64.59
+Travel & Immigration,13,2,11,4,23.27,76.26
+Administrative & Certification,9,4,40,1,6.69,395.92
+Transport & Licensing,9,0,48,1,14.82,1053.6
+Civil Registration,11,1,41,4,12.93,172.16
+Civil Registration,15,4,21,3,11.85,93.74
+Transport & Licensing,14,0,7,6,12.92,18.14
+Civil Registration,12,0,19,3,12.85,112.68
+Civil Registration,10,4,19,7,11.98,49.28
+Administrative & Certification,9,1,11,2,14.21,95.24
+Travel & Immigration,10,1,25,3,19.44,206.49
+Identity & Civil Registration,9,3,32,6,16.57,119.93
+Travel & Immigration,9,1,36,1,17.21,787.81
+Travel & Immigration,14,0,22,3,17.74,144.95
+Administrative & Certification,9,0,41,6,11.59,122.82
+Transport & Licensing,8,0,6,5,18.38,24.75
+Identity & Civil Registration,12,0,17,6,11.89,49.85
+Identity & Civil Registration,10,4,40,4,14.05,205.89
+Transport & Licensing,12,1,14,7,12.96,34.76
+Identity & Civil Registration,9,0,23,7,13.6,69.21
+Civil Registration,9,0,29,7,13.84,90.36
+Identity & Civil Registration,11,2,16,1,13.04,265.28
+Identity & Civil Registration,14,5,23,5,13.45,66.05
+Administrative & Certification,11,2,14,1,7.51,135.46
+Identity & Civil Registration,12,0,24,2,12.57,207.89
+Identity & Civil Registration,12,1,17,3,17.87,120.96
+Administrative & Certification,10,2,10,5,10.16,24.84
+Identity & Civil Registration,10,1,37,4,11.79,141.52
+Administrative & Certification,11,5,29,7,9.31,53.65
+Identity & Civil Registration,8,4,6,3,10.49,24.21
+Identity & Civil Registration,14,2,4,5,11.77,11.59
+Identity & Civil Registration,13,5,17,6,16.99,67.52
+Transport & Licensing,10,1,22,7,15.69,72.56
+Transport & Licensing,11,0,8,2,20.16,116.29
+Travel & Immigration,10,5,33,6,19.79,160.76
+Civil Registration,13,5,18,1,11.92,276.42
+Identity & Civil Registration,14,1,22,4,15.41,80.67
+Travel & Immigration,8,3,7,3,14.12,38.65
+Civil Registration,11,1,39,7,12.45,93.42
+Travel & Immigration,8,3,5,6,19.89,12.61
+Transport & Licensing,12,4,28,7,19.27,106.78
+Administrative & Certification,10,4,22,6,12.12,67.21
+Travel & Immigration,11,3,32,3,17.51,236.99
+Identity & Civil Registration,12,4,13,6,16.73,52.71
+Civil Registration,10,3,11,1,11.42,160.29
+Administrative & Certification,11,4,20,4,8.01,58.65
+Travel & Immigration,14,1,10,1,20.43,197.14
+Transport & Licensing,15,2,23,6,15.55,59.04
+Travel & Immigration,8,2,15,7,23.38,53.36
+Identity & Civil Registration,11,3,44,5,14.75,171.24
+Administrative & Certification,15,0,13,6,10.45,26.0
+Transport & Licensing,12,1,5,2,17.98,57.46
+Administrative & Certification,9,5,40,7,12.4,104.01
+Administrative & Certification,13,0,10,4,11.72,40.71
+Civil Registration,9,3,10,5,15.12,34.79
+Civil Registration,8,3,0,6,13.34,2.2
+Civil Registration,13,2,22,5,12.37,65.23
+Administrative & Certification,12,0,25,3,12.73,148.25
+Travel & Immigration,14,0,25,5,19.8,117.87
+Travel & Immigration,11,1,37,5,20.07,197.92
+Administrative & Certification,15,0,10,7,13.79,23.24
+Transport & Licensing,11,0,17,4,19.57,123.06
+Administrative & Certification,14,0,27,4,9.98,79.41
+Administrative & Certification,8,1,8,4,9.0,13.33
+Identity & Civil Registration,8,5,4,1,17.22,69.61
+Civil Registration,15,3,15,1,13.76,206.44
+Transport & Licensing,15,0,12,1,16.69,225.92
+Administrative & Certification,16,3,2,5,9.29,6.9
+Identity & Civil Registration,10,0,19,3,14.73,139.69
+Civil Registration,8,2,3,7,11.95,1.8
+Travel & Immigration,16,0,6,5,18.54,24.28
+Transport & Licensing,13,0,26,1,16.28,592.66
+Identity & Civil Registration,10,0,12,1,14.58,256.78
+Transport & Licensing,14,2,17,3,15.17,81.4
+Civil Registration,16,2,13,7,13.99,22.58
+Civil Registration,10,2,20,1,14.84,384.69
+Travel & Immigration,14,3,19,2,22.13,207.72
+Travel & Immigration,15,4,10,1,19.39,221.35
+Transport & Licensing,12,4,25,3,17.66,204.7
+Civil Registration,13,3,20,7,12.17,42.41
+Administrative & Certification,10,3,28,5,7.28,56.39
+Identity & Civil Registration,16,2,17,4,15.48,64.73
+Administrative & Certification,16,1,20,2,10.32,105.32
+Identity & Civil Registration,16,2,22,3,19.71,143.56
+Transport & Licensing,14,0,22,4,19.21,117.48
+Civil Registration,8,5,5,2,13.56,37.05
+Civil Registration,11,2,33,5,12.55,107.54
+Identity & Civil Registration,12,4,27,7,14.36,81.07
+Transport & Licensing,16,5,28,2,13.79,203.39
+Identity & Civil Registration,12,2,14,2,10.17,82.78
+Transport & Licensing,12,5,30,1,14.08,547.11
+Transport & Licensing,9,2,26,6,15.9,85.94
+Administrative & Certification,15,0,7,4,5.37,7.87
+Transport & Licensing,11,0,21,2,14.8,226.25
+Civil Registration,8,0,19,2,11.46,124.3
+Transport & Licensing,16,5,4,1,15.53,62.48
+Administrative & Certification,9,2,11,4,8.54,26.58
+Civil Registration,8,1,25,5,11.25,56.08
+Identity & Civil Registration,8,2,4,2,17.79,37.53
+Administrative & Certification,12,1,17,1,11.46,238.23
+Identity & Civil Registration,8,5,11,4,12.77,40.54
+Travel & Immigration,15,5,11,5,19.85,43.5
+Civil Registration,12,0,14,3,11.94,75.76
+Identity & Civil Registration,10,4,34,2,12.31,309.62
+Transport & Licensing,8,2,12,2,14.31,82.95
+Identity & Civil Registration,12,0,7,6,16.22,27.88
+Transport & Licensing,9,5,41,7,15.08,127.66
+Transport & Licensing,16,0,9,6,13.59,24.66
+Identity & Civil Registration,10,1,22,4,13.91,98.16
+Identity & Civil Registration,12,0,16,6,14.26,56.32
+Transport & Licensing,8,2,7,3,11.66,23.95
+Travel & Immigration,9,3,11,1,19.91,279.15
+Identity & Civil Registration,9,1,37,3,15.91,250.39
+Administrative & Certification,8,0,9,5,10.99,19.86
+Civil Registration,14,0,0,5,16.91,0.0
+Identity & Civil Registration,16,5,22,7,16.75,63.55
+Administrative & Certification,16,4,10,7,13.19,26.87
+Identity & Civil Registration,10,5,28,2,20.16,389.9
+Travel & Immigration,15,3,3,1,21.67,65.7
+Administrative & Certification,12,3,10,2,10.36,64.35
+Travel & Immigration,8,4,10,7,22.14,36.69
+Travel & Immigration,8,3,22,6,18.77,70.49
+Civil Registration,12,2,7,1,12.24,102.49
+Identity & Civil Registration,11,1,14,2,12.57,114.79
+Travel & Immigration,8,2,12,4,20.88,59.23
+Administrative & Certification,16,0,23,5,8.57,42.9
+Identity & Civil Registration,14,1,20,7,12.49,35.4
+Administrative & Certification,12,4,22,6,10.91,56.45
+Travel & Immigration,16,5,11,2,19.7,112.93
+Travel & Immigration,16,0,24,1,15.76,434.69
+Identity & Civil Registration,16,0,11,5,10.8,31.79
+Transport & Licensing,10,0,12,4,13.48,57.62
+Identity & Civil Registration,15,4,8,7,12.06,16.64
+Civil Registration,12,1,4,5,12.91,7.65
+Transport & Licensing,14,1,7,4,16.48,25.4
+Identity & Civil Registration,15,0,19,3,16.34,112.89
+Travel & Immigration,9,5,12,1,21.66,356.04
+Travel & Immigration,12,2,26,7,22.36,104.48
+Identity & Civil Registration,9,4,43,6,15.34,168.72
+Civil Registration,10,4,27,2,12.46,250.24
+Civil Registration,11,0,42,5,14.42,186.01
+Transport & Licensing,15,4,18,3,18.02,124.89
+Administrative & Certification,15,3,12,4,10.83,28.41
+Administrative & Certification,11,3,27,6,12.8,77.37
+Identity & Civil Registration,10,1,17,6,8.84,35.94
+Identity & Civil Registration,12,5,21,2,13.36,183.19
+Identity & Civil Registration,16,5,8,3,13.33,40.78
+Travel & Immigration,16,2,22,6,22.54,84.15
+Identity & Civil Registration,10,0,34,7,17.46,132.39
+Civil Registration,9,5,18,1,8.81,218.21
+Administrative & Certification,14,5,14,6,13.1,33.61
+Administrative & Certification,10,3,21,4,7.42,52.7
+Administrative & Certification,9,3,10,5,7.49,20.49
+Civil Registration,8,1,26,1,11.48,292.3
+Transport & Licensing,11,0,25,5,15.3,115.96
+Transport & Licensing,11,5,29,5,12.57,104.91
+Identity & Civil Registration,13,2,12,5,15.43,45.46
+Travel & Immigration,9,1,13,6,21.49,63.65
+Travel & Immigration,14,4,7,7,22.32,29.69
+Civil Registration,14,0,22,6,11.05,49.35
+Transport & Licensing,12,0,19,6,15.91,73.98
+Transport & Licensing,9,1,15,7,15.93,49.61
+Travel & Immigration,12,2,14,5,23.71,86.63
+Transport & Licensing,14,2,16,5,9.76,28.79
+Transport & Licensing,11,1,38,4,13.89,175.67
+Travel & Immigration,10,2,39,6,20.01,176.48
+Civil Registration,12,2,7,1,9.61,81.76
+Transport & Licensing,11,3,26,4,15.43,131.22
+Transport & Licensing,11,3,42,3,15.72,287.03
+Administrative & Certification,11,5,24,7,8.55,42.1
+Identity & Civil Registration,10,4,10,1,14.14,205.23
+Travel & Immigration,14,1,20,5,21.38,84.86
+Administrative & Certification,12,5,5,2,9.48,34.38
+Travel & Immigration,12,3,10,7,19.0,33.63
+Administrative & Certification,13,1,17,6,9.64,35.86
+Identity & Civil Registration,11,2,38,2,13.98,340.64
+Identity & Civil Registration,8,4,20,7,10.17,35.31
+Transport & Licensing,15,4,27,4,17.02,129.46
+Civil Registration,8,2,12,7,11.01,20.26
+Travel & Immigration,13,0,20,6,22.78,108.36
+Travel & Immigration,10,1,37,1,21.3,1002.02
+Travel & Immigration,9,0,15,2,22.57,245.86
+Administrative & Certification,8,4,16,3,7.78,49.56
+Identity & Civil Registration,16,3,4,2,13.18,23.73
+Transport & Licensing,11,2,35,1,13.27,595.95
+Administrative & Certification,11,4,50,7,8.45,97.01
+Transport & Licensing,14,4,24,7,18.75,74.31
+Civil Registration,8,4,18,4,15.27,75.34
+Identity & Civil Registration,13,0,20,2,11.47,160.85
+Transport & Licensing,12,3,20,2,14.99,177.62
+Travel & Immigration,12,5,8,7,19.83,26.91
+Identity & Civil Registration,9,4,9,3,15.29,64.97
+Civil Registration,16,1,13,1,8.13,100.39
+Administrative & Certification,10,2,27,3,6.47,80.59
+Civil Registration,14,5,22,4,13.08,77.47
+Identity & Civil Registration,14,0,8,5,9.71,19.03
+Transport & Licensing,11,3,20,3,15.02,127.2
+Identity & Civil Registration,9,0,33,7,14.36,106.11
+Administrative & Certification,10,5,37,5,10.91,117.81
+Administrative & Certification,15,0,15,7,9.69,22.19
+Administrative & Certification,16,0,9,3,9.2,28.4
+Administrative & Certification,16,1,2,5,11.86,2.87
+Civil Registration,10,1,4,3,12.63,22.0
+Civil Registration,13,2,17,5,10.58,46.76
+Civil Registration,9,1,8,6,12.08,23.29
+Travel & Immigration,14,2,7,3,20.84,49.13
+Administrative & Certification,11,3,34,7,13.78,82.17
+Transport & Licensing,14,3,20,7,17.73,54.08
+Transport & Licensing,14,5,20,7,18.67,55.82
+Administrative & Certification,16,2,17,2,8.66,69.29
+Transport & Licensing,12,3,16,6,14.85,47.76
+Civil Registration,11,4,35,1,11.48,595.25
+Travel & Immigration,12,1,16,1,19.68,378.76
+Travel & Immigration,9,4,33,7,17.78,128.09
+Identity & Civil Registration,9,5,15,2,16.79,179.33
+Transport & Licensing,12,1,13,7,17.94,40.96
+Transport & Licensing,15,1,9,4,15.33,37.18
+Transport & Licensing,12,2,18,3,17.41,125.52
+Travel & Immigration,15,1,23,1,20.49,466.99
+Transport & Licensing,9,3,37,5,17.58,170.02
+Administrative & Certification,12,5,8,6,7.04,10.35
+Travel & Immigration,13,3,10,4,19.68,60.03
+Travel & Immigration,11,0,5,6,19.87,25.42
+Identity & Civil Registration,8,1,12,3,15.37,59.15
+Transport & Licensing,8,4,25,4,14.62,110.63
+Administrative & Certification,16,1,10,3,5.0,20.73
+Transport & Licensing,13,3,22,5,13.62,79.24
+Administrative & Certification,10,4,43,1,9.87,625.69
+Administrative & Certification,10,1,41,4,10.14,135.09
+Transport & Licensing,8,3,11,4,19.7,51.92
+Travel & Immigration,16,2,12,4,21.28,65.1
+Identity & Civil Registration,8,0,14,4,14.18,52.65
+Identity & Civil Registration,14,2,11,5,13.93,32.47
+Civil Registration,10,2,13,4,14.43,59.9
+Travel & Immigration,11,0,36,2,18.7,499.36
+Transport & Licensing,10,5,41,2,15.69,443.1
+Travel & Immigration,15,3,28,5,17.6,94.45
+Identity & Civil Registration,8,0,12,7,17.12,31.81
+Civil Registration,11,5,39,6,12.86,117.34
+Administrative & Certification,10,5,11,5,8.44,19.03
+Administrative & Certification,10,0,24,7,9.75,48.54
+Civil Registration,9,0,49,7,13.12,142.28
+Administrative & Certification,16,2,16,4,9.45,37.45
+Transport & Licensing,11,3,42,1,14.82,801.38
+Administrative & Certification,11,4,14,5,8.56,41.15
+Administrative & Certification,11,2,40,5,10.75,117.33
+Transport & Licensing,16,3,15,2,15.21,113.5
+Civil Registration,11,0,15,6,11.0,43.07
+Transport & Licensing,11,3,10,7,13.06,25.64
+Civil Registration,10,5,23,3,12.17,129.23
+Civil Registration,10,3,23,4,11.6,83.42
+Transport & Licensing,8,2,21,2,15.29,158.24
+Travel & Immigration,13,1,7,2,20.44,85.51
+Travel & Immigration,8,5,17,2,21.65,198.34
+Civil Registration,10,0,29,3,13.54,191.84
+Travel & Immigration,9,1,37,2,21.22,497.9
+Identity & Civil Registration,10,0,40,2,13.47,397.84
+Transport & Licensing,14,5,11,4,14.75,42.81
+Travel & Immigration,13,2,7,5,17.7,28.77
+Administrative & Certification,16,5,1,3,8.7,0.5
+Travel & Immigration,11,3,34,4,20.04,219.35
+Travel & Immigration,16,3,25,2,18.27,229.13
+Identity & Civil Registration,8,3,8,5,14.21,23.51
+Identity & Civil Registration,12,1,20,5,11.88,59.67
+Civil Registration,15,3,20,7,8.35,26.68
+Civil Registration,12,4,29,1,13.8,556.19
+Civil Registration,16,5,13,6,10.96,24.94
+Civil Registration,10,3,16,3,10.16,71.75
+Transport & Licensing,8,5,9,1,13.59,128.92
+Identity & Civil Registration,14,5,26,5,14.93,84.7
+Civil Registration,8,3,4,2,15.02,28.7
+Identity & Civil Registration,14,2,10,2,13.11,64.67
+Civil Registration,14,0,15,7,11.53,31.67
+Transport & Licensing,15,1,5,2,18.36,52.27
+Identity & Civil Registration,12,5,20,4,10.02,73.85
+Civil Registration,16,0,10,2,16.33,92.92
+Identity & Civil Registration,9,2,35,1,19.38,861.03
+Administrative & Certification,11,4,14,1,5.0,102.42
+Transport & Licensing,9,1,34,1,15.79,688.24
+Civil Registration,14,5,11,4,10.42,27.33
+Identity & Civil Registration,14,3,0,4,13.42,0.94
+Identity & Civil Registration,15,0,7,1,13.08,105.59
+Travel & Immigration,14,1,19,3,21.79,136.05
+Transport & Licensing,10,4,36,2,15.75,420.3
+Travel & Immigration,8,5,10,4,18.0,44.27
+Administrative & Certification,16,5,18,7,9.62,28.4
+Civil Registration,12,5,20,5,13.13,73.86
+Civil Registration,8,0,28,7,9.4,44.69
+Travel & Immigration,16,4,20,2,16.38,188.11
+Civil Registration,16,0,1,2,16.38,12.68
+Administrative & Certification,12,0,4,6,8.59,8.92
+Identity & Civil Registration,14,4,20,3,13.7,104.88
+Travel & Immigration,8,2,2,6,19.12,6.8
+Travel & Immigration,8,3,21,4,21.21,105.67
+Identity & Civil Registration,10,5,10,2,17.9,125.78
+Travel & Immigration,13,0,11,6,21.28,55.61
+Travel & Immigration,9,3,37,4,16.66,199.55
+Civil Registration,8,5,6,6,8.95,11.2
+Identity & Civil Registration,14,2,16,4,13.12,57.88
+Identity & Civil Registration,14,3,16,1,13.41,215.24
+Identity & Civil Registration,14,2,9,5,10.21,17.71
+Travel & Immigration,15,5,4,1,21.8,91.82
+Identity & Civil Registration,15,0,25,5,11.61,74.33
+Administrative & Certification,13,5,27,3,13.29,159.09
+Civil Registration,12,4,20,6,16.01,77.22
+Transport & Licensing,15,4,16,7,15.45,41.57
+Transport & Licensing,11,2,19,3,16.97,140.94
+Travel & Immigration,8,3,11,7,17.29,27.49
+Administrative & Certification,14,2,19,1,11.37,215.5
+Identity & Civil Registration,10,1,17,1,12.9,282.74
+Civil Registration,16,5,9,7,9.61,14.8
+Civil Registration,11,3,29,5,11.36,88.04
+Identity & Civil Registration,15,4,0,4,12.98,0.0
+Civil Registration,8,0,5,2,11.28,27.74
+Civil Registration,13,4,18,3,14.09,117.34
+Transport & Licensing,12,3,14,5,14.27,49.48
+Civil Registration,12,5,19,6,15.82,65.18
+Administrative & Certification,10,0,30,7,7.08,48.23
+Transport & Licensing,16,3,13,3,19.55,84.36
+Administrative & Certification,11,3,38,4,7.76,102.66
+Identity & Civil Registration,15,3,11,2,14.0,75.11
+Administrative & Certification,11,0,21,1,8.92,274.44
+Transport & Licensing,8,2,20,4,15.24,74.22
+Administrative & Certification,15,1,19,5,11.76,42.41
+Civil Registration,9,3,17,1,15.3,333.76
+Administrative & Certification,10,1,42,3,12.62,231.35
+Travel & Immigration,15,2,5,5,19.11,24.42
+Identity & Civil Registration,16,3,17,6,14.41,42.07
+Travel & Immigration,16,0,15,7,18.28,47.12
+Identity & Civil Registration,11,4,41,3,11.82,242.73
+Administrative & Certification,14,4,20,3,7.48,58.69
+Civil Registration,10,0,11,7,11.04,28.58
+Civil Registration,14,0,26,5,12.55,75.15
+Travel & Immigration,12,5,38,2,15.79,391.8
+Travel & Immigration,8,1,16,5,19.9,67.76
+Identity & Civil Registration,11,5,37,2,17.34,440.54
+Administrative & Certification,12,2,17,4,12.47,65.98
+Administrative & Certification,10,2,25,3,8.71,93.94
+Transport & Licensing,11,1,41,7,12.93,104.27
+Transport & Licensing,12,3,8,1,17.01,163.53
+Travel & Immigration,8,0,22,6,14.9,67.26
+Travel & Immigration,9,2,13,2,22.44,181.13
+Travel & Immigration,14,2,15,1,19.53,284.2
+Identity & Civil Registration,11,0,17,5,18.03,91.3
+Identity & Civil Registration,13,2,13,5,10.2,29.18
+Civil Registration,13,3,3,1,14.02,49.62
+Travel & Immigration,12,4,6,1,19.78,167.38
+Identity & Civil Registration,11,0,13,1,13.27,253.79
+Identity & Civil Registration,12,5,16,3,10.99,78.99
+Administrative & Certification,15,5,11,1,11.31,128.06
+Civil Registration,16,4,16,5,13.49,46.89
+Travel & Immigration,10,5,14,1,23.93,461.09
+Travel & Immigration,14,2,0,6,22.22,2.7
+Transport & Licensing,16,4,24,7,14.69,64.18
+Transport & Licensing,8,4,25,6,13.79,67.95
+Civil Registration,15,3,7,7,8.99,6.2
+Administrative & Certification,12,1,16,7,13.24,33.33
+Civil Registration,16,3,5,1,10.29,47.38
+Administrative & Certification,13,5,23,3,13.26,134.66
+Travel & Immigration,15,5,20,6,21.16,79.08
+Identity & Civil Registration,9,2,28,3,14.73,184.35
+Transport & Licensing,9,1,15,6,15.32,49.26
+Identity & Civil Registration,16,4,24,6,15.45,74.82
+Transport & Licensing,12,0,17,7,15.97,51.09
+Identity & Civil Registration,13,0,18,3,13.19,114.42
+Civil Registration,9,3,17,3,13.53,98.95
+Transport & Licensing,10,5,46,1,15.68,994.69
+Administrative & Certification,15,1,6,2,8.24,21.43
+Travel & Immigration,10,2,29,2,21.32,396.42
+Identity & Civil Registration,13,1,14,4,13.86,59.23
+Civil Registration,10,2,12,3,13.08,74.27
+Administrative & Certification,10,0,18,6,9.0,33.29
+Transport & Licensing,9,3,31,6,13.34,91.46
+Identity & Civil Registration,16,3,20,6,17.82,60.03
+Civil Registration,16,1,13,1,15.4,199.94
+Civil Registration,9,1,39,4,13.94,172.56
+Identity & Civil Registration,11,4,35,6,13.15,116.8
+Administrative & Certification,13,1,17,2,9.34,101.82
+Transport & Licensing,11,0,39,3,19.04,366.19
+Identity & Civil Registration,14,0,27,6,13.22,73.2
+Transport & Licensing,10,5,41,6,14.61,144.16
+Travel & Immigration,8,2,12,6,24.12,53.65
+Identity & Civil Registration,11,0,15,4,13.9,76.41
+Travel & Immigration,13,5,15,3,23.89,154.13
+Identity & Civil Registration,9,0,29,3,10.92,156.44
+Civil Registration,15,2,0,5,13.14,0.0
+Administrative & Certification,8,0,9,3,14.56,48.36
+Transport & Licensing,8,4,21,3,16.07,130.08
+Identity & Civil Registration,12,4,29,2,13.42,272.5
+Administrative & Certification,12,4,17,4,7.43,42.44
+Travel & Immigration,10,1,32,2,22.38,453.89
+Administrative & Certification,10,1,34,4,8.31,91.66
+Transport & Licensing,8,5,3,7,15.79,7.55
+Civil Registration,13,4,11,6,9.28,30.51
+Travel & Immigration,11,0,34,4,23.43,297.48
+Travel & Immigration,9,4,31,7,22.54,156.06
+Transport & Licensing,11,4,31,7,15.93,109.22
+Civil Registration,16,3,24,4,9.46,57.64
+Civil Registration,10,3,29,6,15.38,99.63
+Civil Registration,16,0,19,3,11.19,80.67
+Civil Registration,10,0,16,7,9.57,34.62
+Identity & Civil Registration,9,0,34,3,10.12,171.73
+Identity & Civil Registration,10,0,30,2,12.58,280.69
+Administrative & Certification,10,5,14,1,6.8,130.81
+Identity & Civil Registration,9,3,41,6,12.63,117.1
+Administrative & Certification,13,4,11,3,11.64,54.08
+Identity & Civil Registration,11,1,28,6,13.17,79.13
+Transport & Licensing,14,5,14,1,16.78,245.28
+Civil Registration,12,1,27,4,10.41,79.27
+Travel & Immigration,11,5,35,3,20.14,324.21
+Civil Registration,12,0,27,4,16.23,153.3
+Travel & Immigration,9,0,24,2,19.23,336.72
+Travel & Immigration,14,0,4,1,20.85,92.81
+Travel & Immigration,8,4,11,3,16.56,71.7
+Civil Registration,14,1,21,4,15.34,78.29
+Travel & Immigration,16,2,9,6,18.95,25.9
+Administrative & Certification,14,2,17,4,12.31,52.62
+Travel & Immigration,12,4,17,2,19.73,233.83
+Civil Registration,10,2,6,2,13.35,51.05
+Identity & Civil Registration,15,0,19,5,15.48,65.75
+Civil Registration,10,2,27,4,11.0,92.46
+Identity & Civil Registration,12,1,26,7,16.4,80.01
+Identity & Civil Registration,14,4,1,4,12.33,5.18
+Administrative & Certification,16,4,20,4,11.71,71.62
+Identity & Civil Registration,16,0,12,1,13.14,176.83
+Travel & Immigration,8,4,21,2,20.77,245.53
+Administrative & Certification,16,0,15,6,8.98,24.47
+Administrative & Certification,9,3,39,3,10.11,175.53
+Identity & Civil Registration,13,2,27,3,11.64,125.93
+Identity & Civil Registration,16,1,16,5,14.54,42.77
+Civil Registration,13,2,16,1,12.1,237.62
+Travel & Immigration,16,1,0,4,18.81,0.0
+Administrative & Certification,11,4,13,3,9.88,63.13
+Civil Registration,10,5,40,2,12.29,337.37
+Identity & Civil Registration,10,4,42,3,12.64,261.26
+Civil Registration,11,2,33,4,11.72,122.56
+Administrative & Certification,14,3,8,2,7.79,30.63
+Identity & Civil Registration,12,2,4,4,19.16,20.11
+Civil Registration,14,4,29,6,14.33,82.66
+Identity & Civil Registration,11,3,6,2,14.6,55.54
+Identity & Civil Registration,10,2,24,7,16.58,75.37
+Administrative & Certification,9,2,30,5,5.65,43.05
+Identity & Civil Registration,12,2,30,6,8.37,56.45
+Civil Registration,16,3,7,1,11.12,75.01
+Administrative & Certification,15,4,5,6,6.97,7.31
+Transport & Licensing,10,2,13,3,15.48,87.41
+Identity & Civil Registration,12,4,33,5,14.45,136.44
+Travel & Immigration,14,4,3,6,22.02,12.29
+Administrative & Certification,13,2,16,2,7.5,75.16
+Travel & Immigration,8,5,22,2,20.88,242.23
+Travel & Immigration,13,1,6,1,20.03,146.54
+Travel & Immigration,8,5,11,5,20.76,47.06
+Transport & Licensing,9,1,20,6,14.86,66.71
+Identity & Civil Registration,13,3,28,3,17.04,191.29
+Administrative & Certification,8,1,10,2,9.77,48.27
+Administrative & Certification,11,2,26,3,13.9,152.02
+Identity & Civil Registration,13,2,25,3,12.26,121.39
+Administrative & Certification,13,4,19,7,11.63,46.71
+Administrative & Certification,12,0,23,1,9.87,311.36
+Transport & Licensing,8,5,11,3,15.28,57.31
+Civil Registration,15,5,12,5,13.39,32.32
+Travel & Immigration,16,3,10,2,19.34,100.41
+Administrative & Certification,15,3,3,7,5.0,2.41
+Identity & Civil Registration,14,4,24,7,7.26,24.91
+Administrative & Certification,11,1,20,3,12.8,102.75
+Administrative & Certification,15,4,11,6,12.71,32.72
+Transport & Licensing,12,1,29,6,20.15,124.98
+Civil Registration,9,4,15,5,11.96,54.57
+Travel & Immigration,15,1,1,2,17.16,10.96
+Identity & Civil Registration,10,4,22,1,13.08,426.42
+Administrative & Certification,16,4,9,3,10.03,33.26
+Civil Registration,11,1,34,1,9.78,425.14
+Identity & Civil Registration,15,3,14,3,17.63,81.76
+Transport & Licensing,12,2,21,5,20.93,108.27
+Transport & Licensing,12,1,13,5,17.05,57.86
+Transport & Licensing,10,3,31,2,15.98,314.53
+Identity & Civil Registration,15,5,24,1,11.15,283.94
+Transport & Licensing,8,0,18,2,19.4,202.72
+Transport & Licensing,12,5,23,4,16.17,121.74
+Transport & Licensing,11,5,35,6,15.36,130.24
+Administrative & Certification,12,3,28,3,11.06,130.46
+Civil Registration,10,3,36,3,10.71,168.03
+Civil Registration,13,2,19,4,12.32,71.55
+Administrative & Certification,11,0,39,1,6.83,396.84
+Travel & Immigration,9,3,33,2,22.39,471.59
+Travel & Immigration,9,4,30,1,19.77,880.24
+Civil Registration,14,1,13,4,14.55,49.07
+Transport & Licensing,10,4,18,4,15.56,98.83
+Transport & Licensing,10,4,32,5,15.7,153.55
+Identity & Civil Registration,13,4,22,5,11.33,67.58
+Travel & Immigration,10,2,28,3,21.67,255.56
+Administrative & Certification,11,2,28,7,8.07,42.77
+Civil Registration,10,2,32,7,10.93,68.89
+Civil Registration,11,5,43,1,12.0,710.13
+Administrative & Certification,14,5,7,7,10.27,4.7
+Identity & Civil Registration,12,2,10,2,10.25,62.24
+Civil Registration,16,5,0,2,11.49,0.0
+Travel & Immigration,14,3,9,4,21.75,50.45
+Transport & Licensing,8,2,3,1,15.17,46.14
+Identity & Civil Registration,11,0,45,3,13.51,299.42
+Travel & Immigration,10,3,35,2,20.36,457.56
+Identity & Civil Registration,13,3,18,4,13.72,74.31
+Transport & Licensing,10,5,35,6,13.73,115.75
+Transport & Licensing,16,4,8,7,15.92,20.6
+Travel & Immigration,10,0,14,2,22.19,230.88
+Civil Registration,12,3,14,4,9.69,39.24
+Identity & Civil Registration,9,4,37,4,13.18,180.1
+Administrative & Certification,16,2,22,3,6.96,46.05
+Transport & Licensing,16,2,0,5,18.07,0.0
+Civil Registration,15,4,13,7,11.8,26.65
+Travel & Immigration,11,3,17,3,18.13,127.07
+Transport & Licensing,8,4,11,1,16.2,203.28
+Transport & Licensing,14,2,5,7,13.35,9.82
+Travel & Immigration,11,1,36,7,17.73,121.34
+Civil Registration,16,3,7,3,8.79,18.34
+Transport & Licensing,14,5,11,4,13.65,40.06
+Transport & Licensing,12,3,4,7,18.99,12.67
+Travel & Immigration,16,4,28,4,18.39,148.16
+Identity & Civil Registration,15,0,1,4,15.03,5.51
+Travel & Immigration,12,5,22,7,18.16,76.35
+Transport & Licensing,8,1,20,6,17.67,57.37
+Administrative & Certification,8,5,9,4,7.74,22.08
+Travel & Immigration,11,2,32,2,20.09,410.4
+Civil Registration,13,5,14,4,12.12,52.03
+Travel & Immigration,8,5,29,5,25.12,159.82
+Identity & Civil Registration,9,4,12,2,15.39,137.34
+Identity & Civil Registration,14,5,8,4,12.7,31.44
+Transport & Licensing,14,3,18,5,17.51,64.88
+Administrative & Certification,8,5,26,1,14.7,401.85
+Administrative & Certification,12,1,23,4,6.41,43.17
+Travel & Immigration,8,0,23,6,18.15,79.06
+Identity & Civil Registration,14,3,18,2,13.48,117.49
+Administrative & Certification,15,4,28,4,9.08,71.02
+Travel & Immigration,15,4,1,5,19.27,1.28
+Civil Registration,13,3,10,1,9.13,107.25
+Administrative & Certification,13,3,24,5,13.09,75.15
+Transport & Licensing,16,3,11,2,12.87,71.38
+Transport & Licensing,13,5,25,3,15.56,167.49
+Civil Registration,12,5,18,5,14.3,70.2
+Administrative & Certification,14,0,21,1,9.93,241.3
+Travel & Immigration,13,3,19,1,17.85,408.22
+Travel & Immigration,15,2,3,4,17.03,9.94
+Transport & Licensing,12,4,12,7,15.49,37.52
+Transport & Licensing,15,3,8,1,14.33,109.6
+Identity & Civil Registration,8,5,24,6,14.45,60.78
+Civil Registration,8,2,8,1,8.92,72.74
+Civil Registration,8,4,8,4,13.79,31.41
+Administrative & Certification,13,0,31,4,10.25,110.18
+Transport & Licensing,14,5,14,4,16.42,59.85
+Civil Registration,9,0,38,1,15.17,850.89
+Transport & Licensing,9,2,28,6,15.04,93.26
+Transport & Licensing,15,5,8,2,14.4,61.43
+Civil Registration,14,5,22,6,10.79,45.67
+Travel & Immigration,13,2,25,5,19.58,118.76
+Administrative & Certification,12,2,5,4,9.8,14.07
+Travel & Immigration,11,0,35,3,18.17,320.14
+Identity & Civil Registration,8,5,6,5,9.55,8.46
+Transport & Licensing,9,0,45,7,14.77,151.19
+Travel & Immigration,16,0,5,7,20.79,17.22
+Travel & Immigration,11,2,32,7,20.3,120.53
+Transport & Licensing,14,0,21,2,18.64,225.78
+Administrative & Certification,14,0,25,5,14.3,83.15
+Civil Registration,10,3,31,3,13.67,182.57
+Travel & Immigration,9,4,15,7,23.04,80.46
+Identity & Civil Registration,14,1,27,7,15.69,63.51
+Transport & Licensing,8,4,9,7,19.76,31.59
+Travel & Immigration,12,3,9,2,24.07,131.62
+Civil Registration,15,1,3,3,14.09,15.03
+Transport & Licensing,14,4,18,5,17.55,65.47
+Travel & Immigration,14,3,13,6,19.55,42.44
+Travel & Immigration,8,4,12,3,19.91,90.17
+Travel & Immigration,9,0,44,1,19.26,1250.81
+Civil Registration,10,1,24,1,13.37,414.62
+Identity & Civil Registration,10,1,37,5,12.42,123.97
+Administrative & Certification,9,2,41,4,9.58,128.36
+Identity & Civil Registration,16,5,3,4,8.82,5.89
+Civil Registration,9,4,20,6,15.79,80.75
+Transport & Licensing,14,3,10,1,15.51,151.55
+Identity & Civil Registration,13,3,7,6,15.0,22.49
+Transport & Licensing,13,5,20,2,19.21,250.35
+Transport & Licensing,9,2,25,7,16.66,76.8
+Transport & Licensing,10,1,12,7,19.18,45.15
+Civil Registration,13,0,15,4,9.27,50.5
+Identity & Civil Registration,10,1,23,3,19.27,188.6
+Administrative & Certification,14,3,21,2,12.39,132.23
+Civil Registration,8,2,9,2,12.46,61.84
+Administrative & Certification,8,2,21,7,13.14,43.2
+Identity & Civil Registration,14,2,26,2,11.43,146.2
+Identity & Civil Registration,13,5,24,4,13.37,102.15
+Transport & Licensing,8,5,11,4,19.18,50.3
+Administrative & Certification,16,0,10,5,5.89,13.41
+Administrative & Certification,8,0,15,6,11.23,32.72
+Transport & Licensing,16,1,15,4,17.17,59.82
+Civil Registration,14,5,11,6,16.33,35.15
+Administrative & Certification,16,2,20,4,6.52,33.59
+Transport & Licensing,16,5,1,4,19.54,2.3
+Identity & Civil Registration,10,3,26,2,12.77,210.58
+Identity & Civil Registration,14,3,0,2,13.02,0.0
+Administrative & Certification,9,1,14,4,7.31,37.62
+Civil Registration,12,2,24,1,9.61,277.98
+Transport & Licensing,10,0,48,3,16.89,399.99
+Identity & Civil Registration,12,3,23,4,11.55,76.21
+Civil Registration,15,1,11,4,13.63,38.68
+Civil Registration,11,1,15,6,10.54,37.41
+Civil Registration,8,0,17,7,9.33,32.76
+Transport & Licensing,10,4,27,6,14.84,108.66
+Administrative & Certification,15,5,3,1,10.74,31.64
+Administrative & Certification,12,2,10,3,9.39,32.37
+Transport & Licensing,13,3,9,6,16.08,27.02
+Civil Registration,11,5,36,5,13.53,136.96
+Administrative & Certification,10,3,26,4,12.38,104.56
+Travel & Immigration,13,3,15,4,19.32,85.71
+Travel & Immigration,13,2,27,3,17.7,189.64
+Transport & Licensing,16,3,9,5,16.17,30.88
+Transport & Licensing,13,3,22,2,17.04,227.72
+Administrative & Certification,16,4,6,4,6.79,9.08
+Travel & Immigration,15,3,8,2,18.04,71.5
+Transport & Licensing,8,3,4,5,14.42,15.89
+Transport & Licensing,11,0,39,7,15.54,141.8
+Civil Registration,11,5,33,4,10.33,116.01
+Civil Registration,8,5,18,3,13.56,84.59
+Transport & Licensing,9,1,18,7,12.47,44.25
+Identity & Civil Registration,14,1,20,5,10.52,41.26
+Civil Registration,11,5,14,3,11.27,68.07
+Transport & Licensing,9,1,12,1,15.61,238.01
+Administrative & Certification,10,4,42,1,6.8,422.42
+Travel & Immigration,10,4,40,2,18.67,557.29
+Civil Registration,9,5,5,2,11.12,40.36
+Travel & Immigration,8,0,16,6,19.13,58.12
+Transport & Licensing,14,2,10,4,16.33,40.16
+Travel & Immigration,15,3,3,7,18.54,6.56
+Identity & Civil Registration,12,5,14,4,17.25,76.69
+Travel & Immigration,13,1,20,7,21.07,75.22
+Travel & Immigration,16,1,22,4,18.22,101.62
+Transport & Licensing,15,1,6,3,16.21,32.66
+Administrative & Certification,8,4,10,6,10.27,24.85
+Administrative & Certification,16,5,23,4,12.67,85.4
+Transport & Licensing,8,0,25,2,14.68,206.51
+Civil Registration,8,1,12,4,13.69,47.17
+Travel & Immigration,11,1,22,5,20.09,112.86
+Identity & Civil Registration,14,5,25,3,17.28,156.61
+Administrative & Certification,8,2,14,5,12.84,30.95
+Administrative & Certification,10,1,17,7,10.43,36.11
+Administrative & Certification,10,1,24,3,9.42,102.19
+Civil Registration,11,3,32,3,13.11,179.57
+Civil Registration,16,2,2,3,11.6,6.82
+Administrative & Certification,10,0,37,6,13.7,124.96
+Travel & Immigration,9,4,37,2,20.17,548.79
+Transport & Licensing,9,2,16,7,15.11,51.33
+Travel & Immigration,9,1,10,3,18.99,76.57
+Travel & Immigration,9,4,15,6,17.33,63.87
+Transport & Licensing,13,4,21,6,17.22,84.65
+Administrative & Certification,11,0,17,6,8.2,34.85
+Civil Registration,12,0,4,7,14.42,10.38
+Administrative & Certification,15,0,6,2,7.16,23.64
+Civil Registration,13,4,18,5,12.28,61.35
+Travel & Immigration,9,3,13,1,22.53,374.98
+Administrative & Certification,11,4,33,3,5.27,87.84
+Administrative & Certification,10,3,32,1,14.44,588.92
+Administrative & Certification,15,2,18,5,9.06,34.07
+Civil Registration,10,3,40,5,12.31,130.01
+Administrative & Certification,9,4,24,6,11.26,72.49
+Administrative & Certification,14,2,23,2,11.6,135.8
+Administrative & Certification,11,5,35,3,10.6,173.72
+Identity & Civil Registration,8,5,24,5,16.19,86.58
+Transport & Licensing,14,4,13,6,17.14,46.43
+Administrative & Certification,9,5,18,7,13.87,50.63
+Transport & Licensing,15,2,0,1,17.15,0.0
+Civil Registration,15,0,25,3,16.32,156.26
+Transport & Licensing,11,2,22,1,17.98,502.83
+Identity & Civil Registration,13,4,25,6,10.03,60.8
+Travel & Immigration,13,4,12,1,25.74,430.9
+Transport & Licensing,13,2,21,6,14.74,60.3
+Travel & Immigration,8,1,20,2,23.29,233.5
+Transport & Licensing,10,2,22,1,16.06,450.35
+Civil Registration,9,4,20,7,14.33,60.03
+Transport & Licensing,14,0,31,4,14.49,132.0
+Transport & Licensing,8,1,0,3,17.38,0.0
+Transport & Licensing,12,1,5,5,15.44,19.14
+Civil Registration,14,4,27,2,15.47,239.83
+Civil Registration,16,2,3,5,12.97,6.25
+Civil Registration,10,0,21,4,14.06,105.48
+Travel & Immigration,8,1,22,2,15.24,161.77
+Travel & Immigration,14,0,19,3,19.81,145.94
+Civil Registration,8,2,3,1,12.9,42.59
+Travel & Immigration,8,5,11,3,20.49,74.81
+Civil Registration,16,3,8,5,14.11,24.61
+Civil Registration,15,5,4,1,11.2,47.32
+Transport & Licensing,14,4,23,1,16.11,420.63
+Administrative & Certification,15,5,6,5,12.6,13.08
+Civil Registration,8,1,6,3,6.99,9.35
+Administrative & Certification,8,5,8,1,11.3,95.34
+Travel & Immigration,10,1,25,6,19.27,107.33
+Identity & Civil Registration,8,2,13,6,11.99,25.91
+Civil Registration,15,4,13,1,12.74,190.09
+Identity & Civil Registration,8,1,12,2,16.7,102.16
+Identity & Civil Registration,12,1,12,3,16.29,76.81
+Civil Registration,15,0,23,6,11.7,51.31
+Travel & Immigration,14,0,9,1,21.93,220.25
+Transport & Licensing,10,3,24,6,17.91,93.05
+Identity & Civil Registration,12,5,13,3,13.81,77.9
+Administrative & Certification,12,1,19,1,8.48,193.76
+Civil Registration,14,2,27,7,10.6,43.83
+Identity & Civil Registration,11,5,18,1,15.84,389.71
+Transport & Licensing,10,4,13,1,15.91,310.08
+Transport & Licensing,15,0,6,7,13.7,13.24
+Transport & Licensing,15,3,15,4,12.29,46.09
+Identity & Civil Registration,12,0,10,4,15.83,53.02
+Identity & Civil Registration,8,1,16,5,12.8,45.41
+Civil Registration,12,1,15,5,12.73,47.3
+Travel & Immigration,16,3,6,5,22.73,27.31
+Administrative & Certification,16,1,9,1,7.12,62.78
+Civil Registration,11,1,34,4,11.9,130.02
+Identity & Civil Registration,9,1,21,2,13.62,182.12
+Administrative & Certification,13,2,23,6,10.84,47.17
+Identity & Civil Registration,15,3,26,4,16.73,108.44
+Identity & Civil Registration,16,2,7,1,11.08,74.2
+Travel & Immigration,8,1,17,7,21.25,50.68
+Travel & Immigration,10,3,30,2,22.27,425.15
+Transport & Licensing,12,3,18,2,15.59,162.47
+Administrative & Certification,8,0,27,7,9.7,45.02
+Administrative & Certification,15,5,13,6,10.92,24.33
+Civil Registration,9,5,9,7,12.76,26.68
+Administrative & Certification,13,3,19,5,11.28,51.55
+Transport & Licensing,16,3,4,7,17.23,13.49
+Identity & Civil Registration,14,4,23,1,11.84,307.03
+Administrative & Certification,14,2,10,5,12.18,21.16
+Identity & Civil Registration,10,2,5,3,16.57,34.82
+Travel & Immigration,15,2,20,3,20.41,136.99
+Transport & Licensing,11,0,16,2,12.71,150.96
+Civil Registration,8,5,15,2,11.75,93.24
+Civil Registration,11,1,10,4,12.43,31.42
+Travel & Immigration,11,1,40,7,17.48,131.09
+Administrative & Certification,12,5,24,5,9.21,57.81
+Civil Registration,10,3,28,3,8.9,108.6
+Transport & Licensing,12,3,23,4,17.34,117.77
+Travel & Immigration,11,1,29,4,20.37,189.39
+Identity & Civil Registration,10,1,16,2,10.38,104.49
+Transport & Licensing,14,4,28,4,16.77,130.91
+Administrative & Certification,10,2,35,5,9.88,88.77
+Travel & Immigration,14,0,9,2,21.14,109.64
+Identity & Civil Registration,10,5,26,5,13.14,96.28
+Identity & Civil Registration,15,2,8,5,12.24,13.26
+Travel & Immigration,11,4,16,4,18.3,112.24
+Travel & Immigration,8,2,15,3,18.82,90.47
+Travel & Immigration,9,3,27,4,20.04,174.45
+Civil Registration,15,4,15,6,12.33,36.04
+Travel & Immigration,15,5,17,2,19.58,173.17
+Civil Registration,9,1,20,5,11.07,56.91
+Transport & Licensing,13,4,10,5,15.23,44.23
+Transport & Licensing,13,5,27,3,21.52,255.51
+Transport & Licensing,9,3,42,3,14.3,260.75
+Identity & Civil Registration,12,0,28,7,12.77,74.97
+Administrative & Certification,14,1,7,3,17.25,41.84
+Identity & Civil Registration,16,1,15,5,14.93,43.59
+Administrative & Certification,15,0,5,2,6.96,22.76
+Identity & Civil Registration,8,4,27,7,15.85,75.85
+Travel & Immigration,10,5,18,5,18.0,91.75
+Identity & Civil Registration,11,3,6,6,16.0,22.41
+Identity & Civil Registration,9,3,30,5,13.54,105.27
+Transport & Licensing,13,4,14,3,15.03,98.44
+Transport & Licensing,8,2,7,3,19.54,42.63
+Identity & Civil Registration,9,2,20,5,15.25,86.02
+Administrative & Certification,8,3,12,7,12.14,18.35
+Civil Registration,10,1,18,1,12.96,296.09
+Civil Registration,14,0,0,6,11.02,2.39
+Civil Registration,9,3,35,6,13.34,106.16
+Travel & Immigration,16,4,7,1,22.66,187.2
+Identity & Civil Registration,10,0,43,1,14.3,908.7
+Travel & Immigration,8,1,24,5,23.96,120.77
+Civil Registration,11,1,10,6,13.87,28.62
+Identity & Civil Registration,14,4,20,3,14.47,108.48
+Civil Registration,8,3,9,5,12.55,22.43
+Transport & Licensing,8,3,6,7,16.3,9.79
+Transport & Licensing,15,3,10,3,13.25,42.88
+Civil Registration,13,1,11,2,11.8,76.41
+Civil Registration,11,4,32,7,12.49,88.65
+Transport & Licensing,14,0,19,2,15.08,161.44
+Transport & Licensing,15,0,11,4,16.74,51.47
+Administrative & Certification,11,4,43,4,10.05,161.08
+Administrative & Certification,13,3,14,4,11.7,46.42
+Administrative & Certification,8,1,24,2,11.46,134.48
+Administrative & Certification,10,2,17,5,10.37,49.68
+Travel & Immigration,13,0,21,5,16.99,105.74
+Civil Registration,9,4,21,2,15.94,251.69
+Civil Registration,16,4,27,4,11.69,97.43
+Civil Registration,16,1,5,1,11.82,57.28
+Transport & Licensing,10,2,11,2,15.25,112.43
+Transport & Licensing,11,1,33,7,14.93,93.0
+Administrative & Certification,9,2,17,4,13.4,68.58
+Identity & Civil Registration,12,1,20,5,17.05,89.5
+Travel & Immigration,9,1,16,7,20.98,65.3
+Civil Registration,11,2,20,5,11.76,60.24
+Administrative & Certification,12,5,7,6,11.36,16.21
+Civil Registration,13,4,9,5,12.16,25.16
+Identity & Civil Registration,13,1,24,4,13.58,99.14
+Travel & Immigration,9,5,43,5,20.74,252.16
+Administrative & Certification,15,1,16,3,9.03,42.73
+Administrative & Certification,14,5,0,7,10.55,2.43
+Identity & Civil Registration,14,1,27,2,14.45,188.37
+Civil Registration,12,3,28,7,13.33,70.73
+Identity & Civil Registration,16,1,5,7,12.64,6.97
+Civil Registration,11,4,36,1,13.56,723.07
+Travel & Immigration,15,1,1,5,18.01,2.75
+Civil Registration,9,5,17,7,10.74,38.39
+Identity & Civil Registration,10,0,12,5,12.84,43.59
+Travel & Immigration,12,3,26,3,17.64,186.75
+Identity & Civil Registration,13,0,10,7,16.23,34.17
+Civil Registration,14,5,4,4,9.87,6.5
+Identity & Civil Registration,10,2,21,1,12.46,334.15
+Identity & Civil Registration,15,4,0,2,16.76,5.01
+Travel & Immigration,10,5,40,5,18.74,210.97
+Administrative & Certification,12,3,14,4,9.59,37.67
+Transport & Licensing,16,0,25,2,13.77,195.44
+Identity & Civil Registration,12,1,23,6,15.83,80.36
+Identity & Civil Registration,14,1,5,1,15.86,77.89
+Civil Registration,16,5,10,2,13.63,75.51
+Transport & Licensing,16,5,10,4,17.18,46.13
+Transport & Licensing,12,2,6,1,16.16,118.0
+Administrative & Certification,11,5,43,3,8.85,177.15
+Civil Registration,9,1,35,7,10.21,68.73
+Identity & Civil Registration,12,4,17,7,16.84,59.66
+Identity & Civil Registration,16,2,5,7,15.68,12.38
+Identity & Civil Registration,12,1,25,3,12.47,123.75
+Identity & Civil Registration,11,1,13,1,14.09,233.69
+Administrative & Certification,8,2,16,6,9.34,24.81
+Civil Registration,11,2,35,3,9.52,141.66
+Administrative & Certification,10,1,30,6,10.39,73.0
+Travel & Immigration,16,2,0,1,19.09,0.3
+Travel & Immigration,12,0,10,5,17.9,49.94
+Travel & Immigration,9,5,15,5,16.75,74.0
+Administrative & Certification,8,2,20,7,6.56,19.84
+Identity & Civil Registration,15,0,15,1,13.18,220.7
+Identity & Civil Registration,16,3,4,3,13.81,19.81
+Travel & Immigration,14,5,20,7,18.07,55.51
+Civil Registration,9,2,26,3,13.43,148.36
+Travel & Immigration,8,5,28,5,19.86,124.64
+Transport & Licensing,9,3,22,2,17.27,238.2
+Travel & Immigration,14,4,25,6,19.6,95.63
+Civil Registration,14,1,18,2,10.27,91.92
+Civil Registration,15,0,8,5,12.25,25.8
+Transport & Licensing,8,2,13,7,13.22,25.37
+Civil Registration,9,5,37,5,13.19,141.99
+Travel & Immigration,16,4,27,4,17.94,138.54
+Travel & Immigration,16,4,18,2,22.02,221.09
+Transport & Licensing,14,5,7,3,15.26,34.35
+Transport & Licensing,8,2,8,6,18.34,25.98
+Travel & Immigration,8,1,11,2,17.53,96.62
+Civil Registration,8,5,19,5,10.51,44.5
+Civil Registration,14,3,17,4,12.84,58.58
+Travel & Immigration,15,1,6,3,22.58,40.78
+Civil Registration,13,1,19,6,15.67,61.9
+Transport & Licensing,10,5,22,3,16.09,163.93
+Civil Registration,14,0,17,3,16.04,103.67
+Transport & Licensing,8,0,29,4,15.36,125.27
+Transport & Licensing,15,4,22,6,18.42,81.34
+Administrative & Certification,16,0,8,7,7.93,13.05
+Identity & Civil Registration,14,1,10,5,14.92,33.69
+Transport & Licensing,15,5,10,5,10.85,22.22
+Identity & Civil Registration,13,2,9,6,11.53,22.09
+Civil Registration,12,4,21,2,13.03,187.21
+Identity & Civil Registration,10,2,27,2,11.11,193.15
+Identity & Civil Registration,16,0,8,4,14.94,32.53
+Identity & Civil Registration,14,1,14,5,15.99,52.21
+Identity & Civil Registration,9,4,47,5,12.9,183.09
+Administrative & Certification,16,0,2,2,7.87,11.97
+Identity & Civil Registration,8,3,4,6,12.96,4.79
+Civil Registration,13,2,3,3,9.88,13.15
+Transport & Licensing,9,2,30,7,15.78,91.56
+Administrative & Certification,13,5,8,6,10.22,19.39
+Administrative & Certification,11,3,9,7,9.33,12.68
+Identity & Civil Registration,11,3,23,5,17.68,109.07
+Administrative & Certification,14,2,10,4,8.42,19.25
+Transport & Licensing,14,2,17,2,19.06,162.01
+Identity & Civil Registration,11,4,55,3,11.71,318.82
+Travel & Immigration,16,0,28,7,20.16,99.33
+Administrative & Certification,12,1,19,3,12.6,98.62
+Civil Registration,9,3,17,1,14.49,316.15
+Identity & Civil Registration,8,3,10,2,13.08,64.41
+Administrative & Certification,9,0,43,5,11.22,146.39
+Administrative & Certification,14,4,0,5,10.93,0.47
+Administrative & Certification,12,3,10,7,8.81,12.39
+Administrative & Certification,11,1,8,7,11.36,22.8
+Administrative & Certification,12,4,17,4,14.1,86.88
+Travel & Immigration,15,5,14,4,21.04,80.56
+Identity & Civil Registration,13,2,20,6,15.25,62.63
+Transport & Licensing,8,1,2,1,17.48,37.26
+Civil Registration,8,1,8,5,8.79,18.66
+Travel & Immigration,12,3,6,4,21.01,34.67
+Transport & Licensing,11,0,22,6,13.76,79.41
+Administrative & Certification,15,2,22,6,8.7,32.47
+Civil Registration,13,0,31,5,16.76,143.79
+Civil Registration,14,0,15,5,11.44,43.5
+Transport & Licensing,13,2,26,5,14.37,90.12
+Identity & Civil Registration,11,4,34,5,16.54,168.11
+Travel & Immigration,13,5,6,2,17.92,64.99
+Transport & Licensing,13,0,19,2,15.02,198.66
+Travel & Immigration,14,1,5,6,22.75,19.76
+Civil Registration,9,2,19,5,12.09,55.28
+Administrative & Certification,13,3,5,2,6.56,20.29
+Civil Registration,10,5,35,7,13.2,98.32
+Transport & Licensing,15,4,11,7,15.13,32.46
+Travel & Immigration,15,3,2,5,23.39,13.47
+Identity & Civil Registration,13,0,11,2,12.67,98.82
+Travel & Immigration,16,0,13,7,22.31,51.86
+Identity & Civil Registration,12,0,17,2,17.91,210.57
+Administrative & Certification,8,3,15,4,8.13,24.32
+Transport & Licensing,13,1,8,7,15.57,20.48
+Civil Registration,14,1,16,4,12.85,49.4
+Travel & Immigration,8,4,18,2,18.11,188.94
+Transport & Licensing,8,4,10,1,16.59,190.4
+Civil Registration,10,2,40,3,11.51,196.5
+Civil Registration,15,5,21,5,11.46,46.34
+Travel & Immigration,12,4,12,6,20.11,52.41
+Civil Registration,16,4,2,2,12.16,9.24
+Transport & Licensing,15,5,19,2,16.36,164.84
+Identity & Civil Registration,12,1,2,5,12.68,4.37
+Administrative & Certification,14,4,25,2,8.78,125.71
+Civil Registration,10,5,26,1,11.74,419.59
+Travel & Immigration,8,5,16,4,19.9,83.04
+Identity & Civil Registration,11,3,6,4,13.03,22.12
+Civil Registration,13,4,22,2,12.71,202.23
+Transport & Licensing,9,5,39,2,12.01,320.6
+Civil Registration,9,5,32,2,10.39,232.52
+Identity & Civil Registration,8,5,22,3,13.38,103.88
+Travel & Immigration,14,4,15,1,18.12,314.34
+Identity & Civil Registration,16,2,6,1,17.58,104.8
+Civil Registration,15,4,8,3,12.04,39.27
+Travel & Immigration,11,2,4,1,20.39,104.55
+Travel & Immigration,13,4,17,3,18.94,151.19
+Transport & Licensing,16,4,14,5,15.97,53.31
+Transport & Licensing,13,5,22,1,13.33,383.86
+Administrative & Certification,10,3,34,5,9.63,86.67
+Identity & Civil Registration,11,2,20,5,11.94,63.3
+Civil Registration,14,0,27,5,11.39,70.11
+Identity & Civil Registration,12,3,28,5,8.37,58.27
+Identity & Civil Registration,15,3,7,6,11.52,12.24
+Civil Registration,15,3,17,1,15.22,254.4
+Travel & Immigration,8,4,13,2,21.83,164.93
+Administrative & Certification,14,5,26,3,12.9,120.2
+Transport & Licensing,11,0,23,5,19.05,130.65
+Transport & Licensing,12,2,19,7,17.48,59.66
+Transport & Licensing,10,4,20,7,15.0,65.6
+Identity & Civil Registration,11,4,18,5,11.72,64.97
+Administrative & Certification,10,4,18,3,12.52,110.61
+Administrative & Certification,8,4,15,3,10.14,55.89
+Identity & Civil Registration,15,5,18,1,19.49,373.55
+Travel & Immigration,9,5,31,4,19.2,203.61
+Administrative & Certification,11,3,23,4,14.34,103.36
+Travel & Immigration,9,1,44,2,19.66,554.25
+Administrative & Certification,9,3,36,6,12.94,103.12
+Administrative & Certification,11,4,31,6,13.73,109.44
+Travel & Immigration,16,0,0,3,17.75,1.48
+Identity & Civil Registration,16,4,21,7,12.93,49.17
+Civil Registration,11,3,11,1,9.73,139.28
+Civil Registration,12,5,8,7,9.29,15.02
+Travel & Immigration,16,1,8,6,21.47,27.13
+Travel & Immigration,10,5,8,2,19.57,104.34
+Travel & Immigration,16,2,7,5,20.12,26.93
+Identity & Civil Registration,8,3,16,3,15.22,80.51
+Civil Registration,10,3,30,6,7.91,54.54
+Transport & Licensing,11,3,5,2,18.83,62.4
+Identity & Civil Registration,8,5,10,2,13.23,74.05
+Civil Registration,15,1,4,3,13.17,21.78
+Administrative & Certification,15,4,16,2,11.37,103.72
+Identity & Civil Registration,11,5,31,3,17.02,244.87
+Travel & Immigration,15,1,3,5,19.77,14.58
+Civil Registration,14,1,14,5,7.33,28.3
+Identity & Civil Registration,15,2,7,4,14.13,26.61
+Travel & Immigration,15,4,11,2,20.44,127.1
+Travel & Immigration,13,5,16,2,17.72,187.27
+Identity & Civil Registration,8,4,5,7,14.32,13.19
+Identity & Civil Registration,16,4,9,2,13.21,68.69
+Identity & Civil Registration,13,2,13,1,11.05,173.66
+Transport & Licensing,16,3,2,4,17.48,7.93
+Administrative & Certification,16,1,7,1,8.76,66.37
+Identity & Civil Registration,9,2,11,3,13.11,67.28
+Civil Registration,11,1,30,6,10.98,73.34
+Civil Registration,9,0,3,2,14.72,31.96
+Civil Registration,8,5,13,5,11.91,34.28
+Civil Registration,16,4,16,4,12.17,55.69
+Identity & Civil Registration,16,3,25,3,13.03,108.7
+Travel & Immigration,16,0,10,5,21.02,54.01
+Civil Registration,15,0,21,5,14.97,71.91
+Civil Registration,13,0,18,3,13.43,111.47
+Civil Registration,12,4,14,2,13.51,130.47
+Administrative & Certification,16,1,2,7,11.33,0.77
+Transport & Licensing,12,1,28,2,12.96,223.1
+Travel & Immigration,13,5,15,7,18.07,47.61
+Civil Registration,9,5,28,4,11.55,110.85
+Administrative & Certification,14,4,7,7,8.4,7.85
+Administrative & Certification,15,1,14,3,7.66,35.66
+Identity & Civil Registration,14,3,17,4,9.88,41.28
+Administrative & Certification,12,1,14,5,7.04,23.34

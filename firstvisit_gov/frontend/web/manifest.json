@@ -1,0 +1,11 @@
+{
+    "name": "CivicEase – Citizen Service Preparation Platform",
+    "short_name": "CivicEase",
+    "start_url": ".",
+    "display": "standalone",
+    "background_color": "#F4F8FB",
+    "theme_color": "#0F3D6E",
+    "description": "AI-Powered Citizen Service Preparation and Smart Appointment Assistance Platform for Sri Lanka (Independent Simulated Platform).",
+    "orientation": "portrait-primary",
+    "prefer_related_applications": false
+}
